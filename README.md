@@ -4,7 +4,7 @@
 
 Authors: Pamela Pajarillo, So Chigusa, Jesse Thaler 
  
-Number of Papers: 1018 
+Number of Papers: 1008
  
 *Inspired by <a href="https://iml-wg.github.io/HEPML-LivingReview/">"A Living Review of Machine Learning for High Energy Physics"</a>, the goal of this repository is to provide an extensive list of citations for those developing and applying quantum information approaches to experimental, phenomenological, or theoretical analyses.  Applications of quantum information science to high energy physics is a relatively new field of research.  This repository will be updated as often as possible with the relevant literature.  Suggestions are most welcome.*
 

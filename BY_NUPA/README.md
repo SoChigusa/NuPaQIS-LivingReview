@@ -219,13 +219,6 @@
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.124.241101">Phys. Rev. Lett. 124, 241101 (2020)</a>:</strong> 18 June 2020</details>
 
 <details>
-<summary> (2020) <b>Axion search with a quantum-limited ferromagnetic haloscope</b> [<a href="https://arxiv.org/abs/2001.08940">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.124.171801">DOI</a>] [<a href="https://inspirehep.net/literature/1777123">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/experiments/1779045"> QUAX Collaboration </a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2001.08940">arXiv:2001.08940</a>:</strong> 24 January 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.124.171801">Phys. Rev. Lett. 124, 171801 (2020)</a>:</strong> 02 May 2020</details>
-
-<details>
 <summary> (2020) <b>Scalable haloscopes for axion dark matter detection in the 30$\mu$eV range with RADES</b> [<a href="https://arxiv.org/abs/2002.07639">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP07(2020)084">DOI</a>] [<a href="https://inspirehep.net/literature/1781292">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1878232"> A. Álvarez Melcón</a>, <a href="https://inspirehep.net/authors/1878233"> S. Arguedas Cuendis</a>, <a href="https://inspirehep.net/authors/1878234"> C. Cogollos</a>, <a href="https://inspirehep.net/authors/2630721"> A. Díaz-Morcillo</a>, <a href="https://inspirehep.net/authors/1071560"> B. Döbrich</a>, <a href="https://inspirehep.net/authors/1043616"> J.D. Gallego</a>, <a href="https://inspirehep.net/authors/1878235"> J.M. García Barceló</a>, <a href="https://inspirehep.net/authors/1075593"> B. Gimeno</a>, <a href="https://inspirehep.net/authors/1878236"> J. Golm</a>, <a href="https://inspirehep.net/authors/1004911"> I.G. Irastorza</a> et al.
@@ -594,6 +587,13 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2510.26754">arXiv:2510.26754</a>:</strong> 30 October 2025
 + <strong>Published in <a href="https://doi.org/10.1103/7cph-m1ln">Phys.Rev.D</a>:</strong> 13 October 2026</details>
 
+<details>
+<summary> (2025) <b>Noise limits for dc SQUID readout of high-$Q$ resonators below 300 MHz</b> [<a href="https://arxiv.org/abs/2504.20398">arXiv</a>] [<a href="https://doi.org/10.1063/5.0280831">DOI</a>] [<a href="https://inspirehep.net/literature/2916524">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2916525"> V. Ankel</a>, <a href="https://inspirehep.net/authors/1822733"> C. Bartram</a>, <a href="https://inspirehep.net/authors/1990087"> J. Begin</a>, <a href="https://inspirehep.net/authors/1376985"> C. Bell</a>, <a href="https://inspirehep.net/authors/1653925"> L. Brouwer</a>, <a href="https://inspirehep.net/authors/1013943"> S. Chaudhuri</a>, <a href="https://inspirehep.net/authors/1943834"> John Clarke</a>, <a href="https://inspirehep.net/authors/2033242"> H.-M. Cho</a>, <a href="https://inspirehep.net/authors/2370990"> J. Corbin</a>, <a href="https://inspirehep.net/authors/1012865"> W. Craddock</a> et al.
++ <strong>Posted on <a href="https://arxiv.org/abs/2504.20398">arXiv:2504.20398</a>:</strong> 28 April 2025
++ <strong>Published in <a href="https://doi.org/10.1063/5.0280831">J. Appl. Phys. 138, 094505 (2025)</a>:</strong> 04 September 2025</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Metrology - Entanglement-Enhanced Sensing}}$
 
 <details>
@@ -776,6 +776,15 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1482980"> Chunlong Li</a>, <a href="https://inspirehep.net/authors/2130075"> Yiwei Huang</a>, <a href="https://inspirehep.net/authors/1924763"> Shien Yang</a>, <a href="https://inspirehep.net/authors/1973803"> Yichong Ren</a>, <a href="https://inspirehep.net/authors/1307059"> Yu Zhang</a>, <a href="https://inspirehep.net/authors/1883070"> Peiran Yin</a>, <a href="https://inspirehep.net/authors/1874719"> Pu Huang</a>, <a href="https://inspirehep.net/authors/2834540"> Fei Xue</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2601.04576">arXiv:2601.04576</a>:</strong> 08 January 2026</details>
 
+###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Resonant Cavities and Circuits}}$
+
+<details>
+<summary> (2020) <b>Axion search with a quantum-limited ferromagnetic haloscope</b> [<a href="https://arxiv.org/abs/2001.08940">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.124.171801">DOI</a>] [<a href="https://inspirehep.net/literature/1777123">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/experiments/1779045"> QUAX Collaboration </a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2001.08940">arXiv:2001.08940</a>:</strong> 24 January 2020
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.124.171801">Phys. Rev. Lett. 124, 171801 (2020)</a>:</strong> 02 May 2020</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Superconducting and Solid-State Platforms}}$
 
 <details>
@@ -798,13 +807,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1474093"> So Chigusa</a>, <a href="https://inspirehep.net/authors/1006388"> Masashi Hazumi</a>, <a href="https://inspirehep.net/authors/2155676"> Ernst David Herbschleb</a>, <a href="https://inspirehep.net/authors/2082834"> Norikazu Mizuochi</a>, <a href="https://inspirehep.net/authors/1060297"> Kazunori Nakayama</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2302.12756">arXiv:2302.12756</a>:</strong> 24 February 2023
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP03(2025)083">JHEP</a>:</strong> 12 March 2025</details>
-
-<details>
-<summary> (2023) <b>Axion detection via superfluid $^3$He ferromagnetic phase and quantum measurement techniques</b> [<a href="https://arxiv.org/abs/2309.09160">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP09(2024)191">DOI</a>] [<a href="https://inspirehep.net/literature/2698791">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1474093"> So Chigusa</a>, <a href="https://inspirehep.net/authors/2958918"> Dan Kondo</a>, <a href="https://inspirehep.net/authors/996443"> Hitoshi Murayama</a>, <a href="https://inspirehep.net/authors/2261442"> Risshin Okabe</a>, <a href="https://inspirehep.net/authors/1979093"> Hiroyuki Sudo</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2309.09160">arXiv:2309.09160</a>:</strong> 17 September 2023
-+ <strong>Published in <a href="https://doi.org/10.1007/JHEP09(2024)191">JHEP</a>:</strong> 26 September 2024</details>
 
 <details>
 <summary> (2024) <b>Nuclear Spin Metrology with Nitrogen Vacancy Center in Diamond for Axion Dark Matter Detection</b> [<a href="https://arxiv.org/abs/2407.07141">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.075028">DOI</a>] [<a href="https://inspirehep.net/literature/2806451">INSPIRE</a>] <code>Expand</code> </summary>
@@ -842,15 +844,6 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3083867"> Chenhao Peng</a>, <a href="https://inspirehep.net/authors/1053648"> Dmitry Budker</a>, <a href="https://inspirehep.net/authors/1008921"> Yuanning Gao</a>, <a href="https://inspirehep.net/authors/3096337"> Xinran Li</a>, <a href="https://inspirehep.net/authors/1336279"> Jia Liu</a>, <a href="https://inspirehep.net/authors/2676242"> Wei Ji</a>, <a href="https://inspirehep.net/authors/1019902"> Jing Shu</a>, <a href="https://inspirehep.net/authors/1869476"> Zhenxing Tang</a>, <a href="https://inspirehep.net/authors/2051794"> Liheng Wang</a> (PHOENIX Collaboration)
 + <strong>Posted on <a href="https://arxiv.org/abs/2606.22814">arXiv:2606.22814</a>:</strong> 22 June 2026</details>
-
-
-
-<details>
-<summary> (2020) <b>Axion search with a quantum-limited ferromagnetic haloscope</b> [<a href="https://arxiv.org/abs/2001.08940">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.124.171801">DOI</a>] [<a href="https://inspirehep.net/literature/1777123">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/experiments/1779045"> QUAX Collaboration </a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2001.08940">arXiv:2001.08940</a>:</strong> 24 January 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.124.171801">Phys. Rev. Lett. 124, 171801 (2020)</a>:</strong> 02 May 2020</details>
 
 
 
@@ -918,6 +911,13 @@
 ##  $\textbf{{\color{#9BC53D}Dark Matter - Axion-Nucleon and EDM Coupling}}$
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Atomic, Molecular, and Nuclear Platforms}}$
+
+<details>
+<summary> (2023) <b>Axion detection via superfluid $^3$He ferromagnetic phase and quantum measurement techniques</b> [<a href="https://arxiv.org/abs/2309.09160">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP09(2024)191">DOI</a>] [<a href="https://inspirehep.net/literature/2698791">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1474093"> So Chigusa</a>, <a href="https://inspirehep.net/authors/2958918"> Dan Kondo</a>, <a href="https://inspirehep.net/authors/996443"> Hitoshi Murayama</a>, <a href="https://inspirehep.net/authors/2261442"> Risshin Okabe</a>, <a href="https://inspirehep.net/authors/1979093"> Hiroyuki Sudo</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2309.09160">arXiv:2309.09160</a>:</strong> 17 September 2023
++ <strong>Published in <a href="https://doi.org/10.1007/JHEP09(2024)191">JHEP</a>:</strong> 26 September 2024</details>
 
 <details>
 <summary> (2013) <b>Cosmic Axion Spin Precession Experiment (CASPEr)</b> [<a href="https://arxiv.org/abs/1306.6089">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevX.4.021030">DOI</a>] [<a href="https://inspirehep.net/literature/1239921">INSPIRE</a>] <code>Expand</code> </summary>
@@ -1024,6 +1024,13 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2504.16044">arXiv:2504.16044</a>:</strong> 22 April 2025
 + <strong>Published in <a href="https://doi.org/10.1103/39nc-vr9m">Phys.Rev.D</a>:</strong> 01 September 2025</details>
 
+<details>
+<summary> (2021) <b>Stochastic Properties of Ultralight Scalar Field Gradients</b> [<a href="https://arxiv.org/abs/2107.10260">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.055037">DOI</a>] [<a href="https://inspirehep.net/literature/1890344">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1056898"> Mariangela Lisanti</a>, <a href="https://inspirehep.net/authors/1518878"> Matthew Moschella</a>, <a href="https://inspirehep.net/authors/1890345"> William Terrano</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2107.10260">arXiv:2107.10260</a>:</strong> 21 July 2021
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.104.055037">Phys. Rev. D 104, 055037 (2021)</a>:</strong> 01 September 2021</details>
+
 ###  $\textbf{{\color{#5BC0EB}Crosslists}}$
 
 <details>
@@ -1121,6 +1128,15 @@
 
 
 <details>
+<summary> (2025) <b>Superradiant Interactions for Relic Detection with Entangled Nuclear Spins</b> [<a href="https://arxiv.org/abs/2508.20520">arXiv</a>] [<a href="https://doi.org/10.1103/z2d9-4gv6">DOI</a>] [<a href="https://inspirehep.net/literature/2964571">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774098"> Marios Galanis</a>, <a href="https://inspirehep.net/authors/1880880"> Onur Hosten</a>, <a href="https://inspirehep.net/authors/1042861"> Asimina Arvanitaki</a>, <a href="https://inspirehep.net/authors/1011762"> Savas Dimopoulos</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2508.20520">arXiv:2508.20520</a>:</strong> 28 August 2025
++ <strong>Published in <a href="https://doi.org/10.1103/z2d9-4gv6">Phys.Rev.A</a>:</strong> 10 June 2026</details>
+
+
+
+<details>
 <summary> (2020) <b>Quantum sensor networks as exotic field telescopes for multi-messenger astronomy</b> [<a href="https://arxiv.org/abs/2002.04352">arXiv</a>] [<a href="https://doi.org/10.1038/s41550-020-01242-7">DOI</a>] [<a href="https://inspirehep.net/literature/1779690">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1912833"> Conner Dailey</a>, <a href="https://inspirehep.net/authors/1964667"> Colin Bradley</a>, <a href="https://inspirehep.net/authors/1892430"> Derek F. Jackson Kimball</a>, <a href="https://inspirehep.net/authors/1073269"> Ibrahim A. Sulai</a>, <a href="https://inspirehep.net/authors/1273951"> Szymon Pustelny</a>, <a href="https://inspirehep.net/authors/1881918"> Arne Wickenbrock</a>, <a href="https://inspirehep.net/authors/1011988"> Andrei Derevianko</a>
@@ -1135,15 +1151,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1898823"> Jason Arakawa</a>, <a href="https://inspirehep.net/authors/3075464"> Muhammad H. Zaheer</a>, <a href="https://inspirehep.net/authors/1059400"> Volodymyr Takhistov</a>, <a href="https://inspirehep.net/authors/1896420"> Marianna S. Safronova</a>, <a href="https://inspirehep.net/authors/1497168"> Joshua Eby</a>, <a href="https://inspirehep.net/authors/2636641"> Charles Cheung</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2502.08716">arXiv:2502.08716</a>:</strong> 12 February 2025
 + <strong>Published in <a href="https://doi.org/10.1088/1475-7516/2026/02/026">JCAP</a>:</strong> 10 February 2026</details>
-
-
-
-<details>
-<summary> (2025) <b>Superradiant Interactions for Relic Detection with Entangled Nuclear Spins</b> [<a href="https://arxiv.org/abs/2508.20520">arXiv</a>] [<a href="https://doi.org/10.1103/z2d9-4gv6">DOI</a>] [<a href="https://inspirehep.net/literature/2964571">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774098"> Marios Galanis</a>, <a href="https://inspirehep.net/authors/1880880"> Onur Hosten</a>, <a href="https://inspirehep.net/authors/1042861"> Asimina Arvanitaki</a>, <a href="https://inspirehep.net/authors/1011762"> Savas Dimopoulos</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2508.20520">arXiv:2508.20520</a>:</strong> 28 August 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/z2d9-4gv6">Phys.Rev.A</a>:</strong> 10 June 2026</details>
 
 
 
@@ -1281,6 +1288,13 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1902753"> M.P. Ross</a>, <a href="https://inspirehep.net/authors/1924369"> E.A. Shaw</a>, <a href="https://inspirehep.net/authors/1877945"> C. Gettings</a>, <a href="https://inspirehep.net/authors/1981243"> S.K. Apple</a>, <a href="https://inspirehep.net/authors/2813600"> I.A. Paulson</a>, <a href="https://inspirehep.net/authors/1007246"> J.H. Gundlach</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2510.21764">arXiv:2510.21764</a>:</strong> 13 October 2025</details>
 
+<details>
+<summary> (2021) <b>A torsion-balance search for ultra low-mass bosonic dark matter</b> [<a href="https://arxiv.org/abs/2109.08822">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.105.042007">DOI</a>] [<a href="https://inspirehep.net/literature/1924368">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1924369"> E.A. Shaw</a>, <a href="https://inspirehep.net/authors/1902753"> M.P. Ross</a>, <a href="https://inspirehep.net/authors/1069573"> C.A. Hagedorn</a>, <a href="https://inspirehep.net/authors/1018948"> E.G. Adelberger</a>, <a href="https://inspirehep.net/authors/1007246"> J.H. Gundlach</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2109.08822">arXiv:2109.08822</a>:</strong> 17 September 2021
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.042007">Phys.Rev.D</a>:</strong> 15 February 2022</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Resonant Cavities and Circuits}}$
 
 <details>
@@ -1382,13 +1396,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2046309"> Fang Zhao</a>, <a href="https://inspirehep.net/authors/1950339"> Ziqian Li</a>, <a href="https://inspirehep.net/authors/1860028"> Akash V. Dixit</a>, <a href="https://inspirehep.net/authors/1950340"> Tanay Roy</a>, <a href="https://inspirehep.net/authors/2104874"> Andrei Vrajitoarea</a>, <a href="https://inspirehep.net/authors/1017468"> Riju Banerjee</a>, <a href="https://inspirehep.net/authors/1018352"> Alexander Anferov</a>, <a href="https://inspirehep.net/authors/1000791"> Kan-Heng Lee</a>, <a href="https://inspirehep.net/authors/1074249"> David I. Schuster</a>, <a href="https://inspirehep.net/authors/1013617"> Aaron Chou</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2501.06882">arXiv:2501.06882</a>:</strong> 12 January 2025
 + <strong>Published in <a href="https://doi.org/10.1103/clp9-xc2n">Phys.Rev.Lett.</a>:</strong> 13 November 2025</details>
-
-<details>
-<summary> (2025) <b>Noise limits for dc SQUID readout of high-$Q$ resonators below 300 MHz</b> [<a href="https://arxiv.org/abs/2504.20398">arXiv</a>] [<a href="https://doi.org/10.1063/5.0280831">DOI</a>] [<a href="https://inspirehep.net/literature/2916524">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2916525"> V. Ankel</a>, <a href="https://inspirehep.net/authors/1822733"> C. Bartram</a>, <a href="https://inspirehep.net/authors/1990087"> J. Begin</a>, <a href="https://inspirehep.net/authors/1376985"> C. Bell</a>, <a href="https://inspirehep.net/authors/1653925"> L. Brouwer</a>, <a href="https://inspirehep.net/authors/1013943"> S. Chaudhuri</a>, <a href="https://inspirehep.net/authors/1943834"> John Clarke</a>, <a href="https://inspirehep.net/authors/2033242"> H.-M. Cho</a>, <a href="https://inspirehep.net/authors/2370990"> J. Corbin</a>, <a href="https://inspirehep.net/authors/1012865"> W. Craddock</a> et al.
-+ <strong>Posted on <a href="https://arxiv.org/abs/2504.20398">arXiv:2504.20398</a>:</strong> 28 April 2025
-+ <strong>Published in <a href="https://doi.org/10.1063/5.0280831">J. Appl. Phys. 138, 094505 (2025)</a>:</strong> 04 September 2025</details>
 
 <details>
 <summary> (2025) <b>Search for Dark Photon Dark Matter with a Mass around 36.1 μeV Using a Frequency-tunable Cavity Controlled through a Coupled Superconducting Qubit</b> [<a href="https://arxiv.org/abs/2505.15619">arXiv</a>] [<a href="https://inspirehep.net/literature/2923459">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -1564,15 +1571,6 @@
 
 
 <details>
-<summary> (2021) <b>A torsion-balance search for ultra low-mass bosonic dark matter</b> [<a href="https://arxiv.org/abs/2109.08822">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.105.042007">DOI</a>] [<a href="https://inspirehep.net/literature/1924368">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1924369"> E.A. Shaw</a>, <a href="https://inspirehep.net/authors/1902753"> M.P. Ross</a>, <a href="https://inspirehep.net/authors/1069573"> C.A. Hagedorn</a>, <a href="https://inspirehep.net/authors/1018948"> E.G. Adelberger</a>, <a href="https://inspirehep.net/authors/1007246"> J.H. Gundlach</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2109.08822">arXiv:2109.08822</a>:</strong> 17 September 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.042007">Phys.Rev.D</a>:</strong> 15 February 2022</details>
-
-
-
-<details>
 <summary> (2022) <b>Entanglement-enhanced optomechanical sensor array for dark matter searches</b> [<a href="https://arxiv.org/abs/2210.07291">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-023-01357-z">DOI</a>] [<a href="https://inspirehep.net/literature/2165672">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1015488"> Anthony J. Brady</a>, <a href="https://inspirehep.net/authors/1659333"> Xin Chen</a>, <a href="https://inspirehep.net/authors/2165675"> Kewen Xiao</a>, <a href="https://inspirehep.net/authors/1358691"> Yi Xia</a>, <a href="https://inspirehep.net/authors/1874230"> Jack Manley</a>, <a href="https://inspirehep.net/authors/2693237"> Mitul Dey Chowdhury</a>, <a href="https://inspirehep.net/authors/1256188"> Zhen Liu</a>, <a href="https://inspirehep.net/authors/1019568"> Roni Harnik</a>, <a href="https://inspirehep.net/authors/1898237"> Dalziel J. Wilson</a>, <a href="https://inspirehep.net/authors/1894710"> Zheshen Zhang</a> et al.
@@ -1591,15 +1589,6 @@
 
 
 ##  $\textbf{{\color{#9BC53D}Dark Matter - Scalar Dark Matter}}$
-
-###  $\textbf{{\color{#5BC0EB}Quantum Information - Open Quantum Systems and Decoherence}}$
-
-<details>
-<summary> (2021) <b>Stochastic Properties of Ultralight Scalar Field Gradients</b> [<a href="https://arxiv.org/abs/2107.10260">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.055037">DOI</a>] [<a href="https://inspirehep.net/literature/1890344">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1056898"> Mariangela Lisanti</a>, <a href="https://inspirehep.net/authors/1518878"> Matthew Moschella</a>, <a href="https://inspirehep.net/authors/1890345"> William Terrano</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2107.10260">arXiv:2107.10260</a>:</strong> 21 July 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.104.055037">Phys. Rev. D 104, 055037 (2021)</a>:</strong> 01 September 2021</details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Atomic, Molecular, and Nuclear Platforms}}$
 
@@ -1835,13 +1824,6 @@
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.124.151301">Phys. Rev. Lett. 124, 151301 (2020)</a>:</strong> 17 April 2020</details>
 
 <details>
-<summary> (2021) <b>A torsion-balance search for ultra low-mass bosonic dark matter</b> [<a href="https://arxiv.org/abs/2109.08822">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.105.042007">DOI</a>] [<a href="https://inspirehep.net/literature/1924368">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1924369"> E.A. Shaw</a>, <a href="https://inspirehep.net/authors/1902753"> M.P. Ross</a>, <a href="https://inspirehep.net/authors/1069573"> C.A. Hagedorn</a>, <a href="https://inspirehep.net/authors/1018948"> E.G. Adelberger</a>, <a href="https://inspirehep.net/authors/1007246"> J.H. Gundlach</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2109.08822">arXiv:2109.08822</a>:</strong> 17 September 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.105.042007">Phys.Rev.D</a>:</strong> 15 February 2022</details>
-
-<details>
 <summary> (2022) <b>Entanglement-enhanced optomechanical sensor array for dark matter searches</b> [<a href="https://arxiv.org/abs/2210.07291">arXiv</a>] [<a href="https://doi.org/10.1038/s42005-023-01357-z">DOI</a>] [<a href="https://inspirehep.net/literature/2165672">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1015488"> Anthony J. Brady</a>, <a href="https://inspirehep.net/authors/1659333"> Xin Chen</a>, <a href="https://inspirehep.net/authors/2165675"> Kewen Xiao</a>, <a href="https://inspirehep.net/authors/1358691"> Yi Xia</a>, <a href="https://inspirehep.net/authors/1874230"> Jack Manley</a>, <a href="https://inspirehep.net/authors/2693237"> Mitul Dey Chowdhury</a>, <a href="https://inspirehep.net/authors/1256188"> Zhen Liu</a>, <a href="https://inspirehep.net/authors/1019568"> Roni Harnik</a>, <a href="https://inspirehep.net/authors/1898237"> Dalziel J. Wilson</a>, <a href="https://inspirehep.net/authors/1894710"> Zheshen Zhang</a> et al.
@@ -1875,13 +1857,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1912305"> Dorian W.P. Amaral</a>, <a href="https://inspirehep.net/authors/2639212"> Dennis G. Uitenbroek</a>, <a href="https://inspirehep.net/authors/2141939"> Tjerk H. Oosterkamp</a>, <a href="https://inspirehep.net/authors/1064620"> Christopher D. Tunnell</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.03814">arXiv:2409.03814</a>:</strong> 05 September 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevLett.134.251001">Phys.Rev.Lett.</a>:</strong> 24 June 2025</details>
-
-<details>
-<summary> (2025) <b>Torsion Balance Experiments Enable Direct Detection of Sub-eV Dark Matter</b> [<a href="https://arxiv.org/abs/2506.07763">arXiv</a>] [<a href="https://doi.org/10.1103/8lbh-lblh">DOI</a>] [<a href="https://inspirehep.net/literature/2931713">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/998328"> Shigeki Matsumoto</a>, <a href="https://inspirehep.net/authors/2701928"> Jie Sheng</a>, <a href="https://inspirehep.net/authors/1829942"> Chuan-Yang Xing</a>, <a href="https://inspirehep.net/authors/2929732"> Lin Zhu</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2506.07763">arXiv:2506.07763</a>:</strong> 09 June 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/8lbh-lblh">Phys. Rev. Lett. 136, 121803 (2026)</a>:</strong> 26 March 2026</details>
 
 <details>
 <summary> (2025) <b>Searching for Ultralight Dark Matter with MOLeQuTE: a Massive Optically Levitated Quantum Tabletop Experiment</b> [<a href="https://arxiv.org/abs/2512.00166">arXiv</a>] [<a href="https://doi.org/10.1103/2t8j-3wzj">DOI</a>] [<a href="https://inspirehep.net/literature/3088044">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2321,6 +2296,13 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2508.00815">arXiv:2508.00815</a>:</strong> 01 August 2025
 + <strong>Published in <a href="https://doi.org/10.1103/j76m-gcp1">PRX Quantum 6 (2025), 040367</a>:</strong> 01 December 2025</details>
 
+<details>
+<summary> (2025) <b>Torsion Balance Experiments Enable Direct Detection of Sub-eV Dark Matter</b> [<a href="https://arxiv.org/abs/2506.07763">arXiv</a>] [<a href="https://doi.org/10.1103/8lbh-lblh">DOI</a>] [<a href="https://inspirehep.net/literature/2931713">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/998328"> Shigeki Matsumoto</a>, <a href="https://inspirehep.net/authors/2701928"> Jie Sheng</a>, <a href="https://inspirehep.net/authors/1829942"> Chuan-Yang Xing</a>, <a href="https://inspirehep.net/authors/2929732"> Lin Zhu</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2506.07763">arXiv:2506.07763</a>:</strong> 09 June 2025
++ <strong>Published in <a href="https://doi.org/10.1103/8lbh-lblh">Phys. Rev. Lett. 136, 121803 (2026)</a>:</strong> 26 March 2026</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Superconducting and Solid-State Platforms}}$
 
 <details>
@@ -2726,14 +2708,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2633534"> Kinga Anna Woźniak</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/1021028"> Maurizio Pierini</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1011717"> Günther Dissertori</a>, <a href="https://inspirehep.net/authors/1918763"> Panagiotis Barkoutsos</a>, <a href="https://inspirehep.net/authors/1918765"> Ivano Tavernelli</a>
 + <strong>Published in <a href="https://doi.org/10.1088/1742-6596/2438/1/012115">J.Phys.Conf.Ser.</a>:</strong> 2023</details>
 
-<details>
-<summary> (2025) <b>Guided Graph Compression for Quantum Graph Neural Networks</b> [<a href="https://arxiv.org/abs/2506.09862">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/adffe2">DOI</a>] [<a href="https://inspirehep.net/literature/2933317">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1041381"> Mikel Casals</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/2072249"> Elias F. Combarro</a>, <a href="https://inspirehep.net/authors/2145407"> Eduard Alarcón</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2506.09862">arXiv:2506.09862</a>:</strong> 11 June 2025
-+ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/adffe2">Mach.Learn.Sci.Tech.</a>:</strong> 12 September 2025
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
-
 ###  $\textbf{{\color{#5BC0EB}Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization}}$
 
 <details>
@@ -2802,7 +2776,7 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1964884"> Kathleen E. Hamilton</a>, <a href="https://inspirehep.net/authors/1982115"> Prasanna Date</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1262268"> Alessio Gianelle</a>, <a href="https://inspirehep.net/authors/1342183"> Lorenzo Sestini</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.08805">arXiv:2203.08805</a>:</strong> 15 March 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -3099,7 +3073,7 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1964884"> Kathleen E. Hamilton</a>, <a href="https://inspirehep.net/authors/1982115"> Prasanna Date</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1262268"> Alessio Gianelle</a>, <a href="https://inspirehep.net/authors/1342183"> Lorenzo Sestini</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.08805">arXiv:2203.08805</a>:</strong> 15 March 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -3340,7 +3314,7 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1964884"> Kathleen E. Hamilton</a>, <a href="https://inspirehep.net/authors/1982115"> Prasanna Date</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1262268"> Alessio Gianelle</a>, <a href="https://inspirehep.net/authors/1342183"> Lorenzo Sestini</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.08805">arXiv:2203.08805</a>:</strong> 15 March 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -3364,13 +3338,6 @@
 ##  $\textbf{{\color{#9BC53D}Data Analysis - Jet Reconstruction}}$
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
-
-<details>
-<summary> (2022) <b>Medium induced jet broadening in a quantum computer</b> [<a href="https://arxiv.org/abs/2208.06750">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.106.074013">DOI</a>] [<a href="https://inspirehep.net/literature/2136025">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939919"> João Barata</a>, <a href="https://inspirehep.net/authors/1436462"> Xiaojian Du</a>, <a href="https://inspirehep.net/authors/1837184"> Meijian Li</a>, <a href="https://inspirehep.net/authors/2094301"> Wenyang Qian</a>, <a href="https://inspirehep.net/authors/990566"> Carlos A. Salgado</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2208.06750">arXiv:2208.06750</a>:</strong> 13 August 2022
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.074013">Phys. Rev. D 106, 074013 (2022)</a>:</strong> 01 October 2022</details>
 
 <details>
 <summary> (2024) <b>Efficient Quantum Simulation of QCD Jets on the Light Front</b> [<a href="https://arxiv.org/abs/2411.09762">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.096001">DOI</a>] [<a href="https://inspirehep.net/literature/2849124">INSPIRE</a>] <code>Expand</code> </summary>
@@ -3431,6 +3398,16 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3201543"> Benjamin Jobilal</a>, <a href="https://inspirehep.net/authors/2732637"> Jinghong Yang</a>, <a href="https://inspirehep.net/authors/2433934"> Trevor Smith</a>, <a href="https://inspirehep.net/authors/2164239"> Vincent Calvo</a>, <a href="https://inspirehep.net/authors/1045471"> Zhong-Bo Kang</a>, <a href="https://inspirehep.net/authors/1030784"> Shabnam Jabeen</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2609.04367">arXiv:2609.04367</a>:</strong> 03 September 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
+
+###  $\textbf{{\color{#5BC0EB}Quantum Machine Learning - Representation Learning and Anomaly Detection}}$
+
+<details>
+<summary> (2025) <b>Guided Graph Compression for Quantum Graph Neural Networks</b> [<a href="https://arxiv.org/abs/2506.09862">arXiv</a>] [<a href="https://doi.org/10.1088/2632-2153/adffe2">DOI</a>] [<a href="https://inspirehep.net/literature/2933317">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1041381"> Mikel Casals</a>, <a href="https://inspirehep.net/authors/1918516"> Vasilis Belis</a>, <a href="https://inspirehep.net/authors/2072249"> Elias F. Combarro</a>, <a href="https://inspirehep.net/authors/2145407"> Eduard Alarcón</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2506.09862">arXiv:2506.09862</a>:</strong> 11 June 2025
++ <strong>Published in <a href="https://doi.org/10.1088/2632-2153/adffe2">Mach.Learn.Sci.Tech.</a>:</strong> 12 September 2025
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization}}$
@@ -3528,7 +3505,7 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1964884"> Kathleen E. Hamilton</a>, <a href="https://inspirehep.net/authors/1982115"> Prasanna Date</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1262268"> Alessio Gianelle</a>, <a href="https://inspirehep.net/authors/1342183"> Lorenzo Sestini</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.08805">arXiv:2203.08805</a>:</strong> 15 March 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2023) <b>Quantum Computing for High-Energy Physics: State of the Art and Challenges. Summary of the QC4HEP Working Group</b> [<a href="https://arxiv.org/abs/2307.03236">arXiv</a>] [<a href="https://doi.org/10.1103/PRXQuantum.5.037001">DOI</a>] [<a href="https://inspirehep.net/literature/2675145">INSPIRE</a>] <code>Expand</code> </summary>
@@ -3598,6 +3575,13 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2305.11518">arXiv:2305.11518</a>:</strong> 19 May 2023
 + <strong>Published in <a href="https://doi.org/10.1038/s42254-024-00714-3">Nature Rev.Phys.</a>:</strong> 16 April 2024</details>
 
+<details>
+<summary> (2025) <b>Superradiant Interactions for Relic Detection with Entangled Nuclear Spins</b> [<a href="https://arxiv.org/abs/2508.20520">arXiv</a>] [<a href="https://doi.org/10.1103/z2d9-4gv6">DOI</a>] [<a href="https://inspirehep.net/literature/2964571">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774098"> Marios Galanis</a>, <a href="https://inspirehep.net/authors/1880880"> Onur Hosten</a>, <a href="https://inspirehep.net/authors/1042861"> Asimina Arvanitaki</a>, <a href="https://inspirehep.net/authors/1011762"> Savas Dimopoulos</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2508.20520">arXiv:2508.20520</a>:</strong> 28 August 2025
++ <strong>Published in <a href="https://doi.org/10.1103/z2d9-4gv6">Phys.Rev.A</a>:</strong> 10 June 2026</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Superconducting and Solid-State Platforms}}$
 
 <details>
@@ -3660,7 +3644,7 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1309026"> Andrea Delgado</a>, <a href="https://inspirehep.net/authors/1964884"> Kathleen E. Hamilton</a>, <a href="https://inspirehep.net/authors/1982115"> Prasanna Date</a>, <a href="https://inspirehep.net/authors/1023557"> Jean-Roch Vlimant</a>, <a href="https://inspirehep.net/authors/1906752"> Duarte Magano</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/1017362"> Pedrame Bargassa</a>, <a href="https://inspirehep.net/authors/1077384"> Anthony Francis</a>, <a href="https://inspirehep.net/authors/1262268"> Alessio Gianelle</a>, <a href="https://inspirehep.net/authors/1342183"> Lorenzo Sestini</a> et al.
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.08805">arXiv:2203.08805</a>:</strong> 15 March 2022
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
@@ -3741,13 +3725,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2019909"> Michael Schenk</a>, <a href="https://inspirehep.net/authors/2072249"> Elías F. Combarro</a>, <a href="https://inspirehep.net/authors/1990556"> Michele Grossi</a>, <a href="https://inspirehep.net/authors/1067612"> Verena Kain</a>, <a href="https://inspirehep.net/authors/1646777"> Kevin Shing Bruce Li</a>, <a href="https://inspirehep.net/authors/2155339"> Mircea-Marian Popa</a>, <a href="https://inspirehep.net/authors/1028732"> Sofia Vallecorsa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2209.11044">arXiv:2209.11044</a>:</strong> 22 September 2022
 + <strong>Published in <a href="https://doi.org/10.1088/2058-9565/ad261b">Quantum Sci.Technol.</a>:</strong> 21 February 2024
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
-
-<details>
-<summary> (2025) <b>Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning</b> [<a href="https://arxiv.org/abs/2511.04856">arXiv</a>] [<a href="https://inspirehep.net/literature/3080921">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2054266"> Thore Gerlach</a>, <a href="https://inspirehep.net/authors/2019909"> Michael Schenk</a>, <a href="https://inspirehep.net/authors/1067612"> Verena Kain</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2511.04856">arXiv:2511.04856</a>:</strong> 06 November 2025
 + <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference}}$
@@ -3878,13 +3855,6 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2312.05344">arXiv:2312.05344</a>:</strong> 08 December 2023</details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement and Bell Nonlocality}}$
-
-<details>
-<summary> (2020) <b>Geometric Quantum Information Structure in Quantum Fields and their Lattice Simulation</b> [<a href="https://arxiv.org/abs/2008.03647">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.103.065007">DOI</a>] [<a href="https://inspirehep.net/literature/1810879">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1722450"> Natalie Klco</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2008.03647">arXiv:2008.03647</a>:</strong> 09 August 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.103.065007">Phys. Rev. D 103, 065007 (2021)</a>:</strong> 23 March 2021</details>
 
 <details>
 <summary> (2021) <b>Entanglement Spheres and a UV-IR connection in Effective Field Theories</b> [<a href="https://arxiv.org/abs/2103.14999">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.127.211602">DOI</a>] [<a href="https://inspirehep.net/literature/1854166">INSPIRE</a>] <code>Expand</code> </summary>
@@ -4069,6 +4039,15 @@
 
 ##  $\textbf{{\color{#9BC53D}Field Theory - Scattering Amplitudes}}$
 
+###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
+
+<details>
+<summary> (2025) <b>Quantum simulation of scattering amplitudes and interferences in perturbative QCD</b> [<a href="https://arxiv.org/abs/2507.07194">arXiv</a>] [<a href="https://doi.org/10.1140/epjc/s10052-026-16121-0">DOI</a>] [<a href="https://inspirehep.net/literature/2944584">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1674622"> Herschel A. Chawdhry</a>, <a href="https://inspirehep.net/authors/1274709"> Mathieu Pellen</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2507.07194">arXiv:2507.07194</a>:</strong> 09 July 2025
++ <strong>Published in <a href="https://doi.org/10.1140/epjc/s10052-026-16121-0">Eur.Phys.J.C</a>:</strong> 11 August 2026</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement and Bell Nonlocality}}$
 
 <details>
@@ -4128,13 +4107,6 @@
 + <strong>Published in <a href="https://doi.org/10.1007/JHEP07(2024)156">JHEP</a>:</strong> 18 July 2024</details>
 
 <details>
-<summary> (2024) <b>An Area Law for Entanglement Entropy in Particle Scattering</b> [<a href="https://arxiv.org/abs/2405.08056">arXiv</a>] [<a href="https://doi.org/10.1103/3yg7-r5s9">DOI</a>] [<a href="https://inspirehep.net/literature/2786535">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/999724"> Ian Low</a>, <a href="https://inspirehep.net/authors/1663425"> Zhewei Yin</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2405.08056">arXiv:2405.08056</a>:</strong> 13 May 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/3yg7-r5s9">Phys.Rev.D</a>:</strong> 06 March 2026</details>
-
-<details>
 <summary> (2025) <b>Qubit entanglement from forward scattering</b> [<a href="https://arxiv.org/abs/2510.04200">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP04(2026)014">DOI</a>] [<a href="https://inspirehep.net/literature/3063292">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1042771"> Kamila Kowalska</a>, <a href="https://inspirehep.net/authors/1259379"> Enrico Maria Sessolo</a>
@@ -4163,6 +4135,13 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/989403"> Shigenori Seki</a>, <a href="https://inspirehep.net/authors/988583"> Sang-Jin Sin</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/1404.0794">arXiv:1404.0794</a>:</strong> 03 April 2014
 + <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2014.06.030">Phys.Lett.B</a>:</strong> 30 July 2014</details>
+
+<details>
+<summary> (2024) <b>An Area Law for Entanglement Entropy in Particle Scattering</b> [<a href="https://arxiv.org/abs/2405.08056">arXiv</a>] [<a href="https://doi.org/10.1103/3yg7-r5s9">DOI</a>] [<a href="https://inspirehep.net/literature/2786535">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/999724"> Ian Low</a>, <a href="https://inspirehep.net/authors/1663425"> Zhewei Yin</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2405.08056">arXiv:2405.08056</a>:</strong> 13 May 2024
++ <strong>Published in <a href="https://doi.org/10.1103/3yg7-r5s9">Phys.Rev.D</a>:</strong> 06 March 2026</details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - State Tomography and Characterization}}$
 
@@ -4247,6 +4226,22 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2519577"> Siddhartha Harmalkar</a>, <a href="https://inspirehep.net/authors/1239062"> Henry Lamm</a>, <a href="https://inspirehep.net/authors/1626506"> Scott Lawrence</a> (NuQS Collaboration)
 + <strong>Posted on <a href="https://arxiv.org/abs/2001.11490">arXiv:2001.11490</a>:</strong> 30 January 2020</details>
+
+<details>
+<summary> (2025) <b>Digital quantum simulations of scattering in quantum field theories using W states</b> [<a href="https://arxiv.org/abs/2505.03111">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03436-8">DOI</a>] [<a href="https://inspirehep.net/literature/2918564">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
++ <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
+
+<details>
+<summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://doi.org/10.1103/tlnp-42yg">DOI</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2603.15621">arXiv:2603.15621</a>:</strong> 16 March 2026
++ <strong>Published in <a href="https://doi.org/10.1103/tlnp-42yg">Phys. Rev. D 114 (2026) 11, 114502</a>:</strong> 01 December 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
 
@@ -4366,6 +4361,15 @@
 + <strong>Published in <a href="https://doi.org/10.1103/h7mq-cbz4">Phys. Rev. D 113, 114508 (2026)</a>:</strong> 01 June 2026
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
+###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement and Bell Nonlocality}}$
+
+<details>
+<summary> (2020) <b>Geometric Quantum Information Structure in Quantum Fields and their Lattice Simulation</b> [<a href="https://arxiv.org/abs/2008.03647">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.103.065007">DOI</a>] [<a href="https://inspirehep.net/literature/1810879">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1722450"> Natalie Klco</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2008.03647">arXiv:2008.03647</a>:</strong> 09 August 2020
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.103.065007">Phys. Rev. D 103, 065007 (2021)</a>:</strong> 23 March 2021</details>
+
 ###  $\textbf{{\color{#5BC0EB}Crosslists}}$
 
 <details>
@@ -4390,13 +4394,6 @@
 ##  $\textbf{{\color{#9BC53D}Lattice Field Theories - Gauge Theories}}$
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Equilibrium Properties and Spectra}}$
-
-<details>
-<summary> (2019) <b>Emergence of Gauss' Law in a $Z_2$ Lattice Gauge Theory</b> [<a href="https://arxiv.org/abs/1904.05414">arXiv</a>] [<a href="https://doi.org/10.1016/j.physletb.2020.135484">DOI</a>] [<a href="https://inspirehep.net/literature/1729243">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2025789"> Jernej Frank</a>, <a href="https://inspirehep.net/authors/1275246"> Emilie Huffman</a>, <a href="https://inspirehep.net/authors/1014065"> Shailesh Chandrasekharan</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/1904.05414">arXiv:1904.05414</a>:</strong> 10 April 2019
-+ <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2020.135484">Physics Letters B, Volume 806, 10 July 2020, 135484</a>:</strong> 10 July 2020</details>
 
 <details>
 <summary> (2021) <b>SU(2) lattice gauge theory on a quantum annealer</b> [<a href="https://arxiv.org/abs/2103.08661">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.104.034501">DOI</a>] [<a href="https://inspirehep.net/literature/1851893">INSPIRE</a>] <code>Expand</code> </summary>
@@ -4561,14 +4558,6 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.20387">arXiv:2505.20387</a>:</strong> 26 May 2025</details>
 
 <details>
-<summary> (2025) <b>Pathfinding Quantum Simulations of Neutrinoless Double-$β$ Decay</b> [<a href="https://arxiv.org/abs/2506.05757">arXiv</a>] [<a href="https://doi.org/10.1038/s41467-026-68536-8">DOI</a>] [<a href="https://inspirehep.net/literature/2931439">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1991921"> Ivan A. Chernyshev</a>, <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>, <a href="https://inspirehep.net/authors/1949385"> Andrii Maksymov</a>, <a href="https://inspirehep.net/authors/2755582"> Felix Tripier</a>, <a href="https://inspirehep.net/authors/1629920"> Miguel Angel Lopez-Ruiz</a>, <a href="https://inspirehep.net/authors/1871165"> Andrew Arrasmith</a>, <a href="https://inspirehep.net/authors/2708598"> Yvette de Sereville</a>, <a href="https://inspirehep.net/authors/1958981"> Aharon Brodutch</a> et al.
-+ <strong>Posted on <a href="https://arxiv.org/abs/2506.05757">arXiv:2506.05757</a>:</strong> 06 June 2025
-+ <strong>Published in <a href="https://doi.org/10.1038/s41467-026-68536-8">Nature Commun.</a>:</strong> 23 January 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
-
-<details>
 <summary> (2025) <b>Real-Time Observation of Aharonov-Bohm Interference in a $\mathbb{Z}_2$ Lattice Gauge Theory on a Hybrid Qubit-Oscillator Quantum Computer</b> [<a href="https://arxiv.org/abs/2507.19588">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03400-6">DOI</a>] [<a href="https://inspirehep.net/literature/2954838">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2121161"> S. Saner</a>, <a href="https://inspirehep.net/authors/2121160"> O. Băzăvan</a>, <a href="https://inspirehep.net/authors/983947"> D.J. Webb</a>, <a href="https://inspirehep.net/authors/1972262"> G. Araneda</a>, <a href="https://inspirehep.net/authors/1916773"> C.J. Ballance</a>, <a href="https://inspirehep.net/authors/1972258"> R. Srinivas</a>, <a href="https://inspirehep.net/authors/1059723"> D.M. Lucas</a>, <a href="https://inspirehep.net/authors/1065355"> A. Bermúdez</a>
@@ -4664,6 +4653,19 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1255568"> Tomoya Hayata</a>, <a href="https://inspirehep.net/authors/1006060"> Yoshimasa Hidaka</a>, <a href="https://inspirehep.net/authors/1591036"> Yuta Kikuchi</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2601.13530">arXiv:2601.13530</a>:</strong> 20 January 2026
 + <strong>Published in <a href="https://doi.org/10.1103/vlpv-n8dy">Phys.Rev.Res.</a>:</strong> 04 August 2026</details>
+
+<details>
+<summary> (2025) <b>Universal framework with exponential speedup for the quantum simulation of quantum field theories including QCD</b> [<a href="https://arxiv.org/abs/2506.18966">arXiv</a>] [<a href="https://inspirehep.net/literature/2938319">INSPIRE</a>] <code>Expand</code><br> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2506.18966">arXiv:2506.18966</a>:</strong> 23 June 2025</details>
+
+<details>
+<summary> (2026) <b>Quantum Simulation of QCD in Axial Gauge</b> [<a href="https://arxiv.org/abs/2608.16783">arXiv</a>] [<a href="https://doi.org/10.1103/64qx-5xts">DOI</a>] [<a href="https://inspirehep.net/literature/3191799">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2608.16783">arXiv:2608.16783</a>:</strong> 17 August 2026
++ <strong>Published in <a href="https://doi.org/10.1103/64qx-5xts">Phys. Rev. D 114, 094507 (2026)</a>:</strong> 01 November 2026</details>
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
 
@@ -5537,13 +5539,6 @@
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
-<summary> (2025) <b>Digital quantum simulations of scattering in quantum field theories using W states</b> [<a href="https://arxiv.org/abs/2505.03111">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03436-8">DOI</a>] [<a href="https://inspirehep.net/literature/2918564">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
-+ <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026</details>
-
-<details>
 <summary> (2024) <b>Real-time Dynamics of the Schwinger Model as an Open Quantum System with Neural Density Operators</b> [<a href="https://arxiv.org/abs/2402.06607">arXiv</a>] [<a href="https://doi.org/10.1007/JHEP06(2024)211">DOI</a>] [<a href="https://inspirehep.net/literature/2756990">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1684459"> Joshua Lin</a>, <a href="https://inspirehep.net/authors/1886969"> Di Luo</a>, <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>, <a href="https://inspirehep.net/authors/1091403"> Phiala E. Shanahan</a>
@@ -6009,13 +6004,6 @@
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.98.124006">Phys. Rev. D 98, 124006 (2018)</a>:</strong> 11 December 2018</details>
 
 <details>
-<summary> (2020) <b>Relative Acceleration Noise Mitigation for Entangling Masses via Quantum Gravity</b> [<a href="https://arxiv.org/abs/2007.15029">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.3.023178">DOI</a>] [<a href="https://inspirehep.net/literature/1809482">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1675653"> Marko Toroš</a>, <a href="https://inspirehep.net/authors/2515861"> Thomas W. Van De Kamp</a>, <a href="https://inspirehep.net/authors/1954957"> Ryan J. Marshman</a>, <a href="https://inspirehep.net/authors/1020879"> M.S. Kim</a>, <a href="https://inspirehep.net/authors/998165"> Anupam Mazumdar</a>, <a href="https://inspirehep.net/authors/1922919"> Sougato Bose</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2007.15029">arXiv:2007.15029</a>:</strong> 29 July 2020
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.3.023178">Phys.Rev.Res.</a>:</strong> 04 June 2021</details>
-
-<details>
 <summary> (2024) <b>A Superconducting Levitated Detector of Gravitational Waves</b> [<a href="https://arxiv.org/abs/2408.01583">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevLett.134.181402">DOI</a>] [<a href="https://inspirehep.net/literature/2814427">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1275237"> Daniel Carney</a>, <a href="https://inspirehep.net/authors/2858588"> Gerard Higgins</a>, <a href="https://inspirehep.net/authors/1831296"> Giacomo Marocco</a>, <a href="https://inspirehep.net/authors/2817632"> Michael Wentzel</a>
@@ -6042,6 +6030,16 @@
 
 
 ##  $\textbf{{\color{#9BC53D}Neutrino Physics - Collective Flavor Dynamics}}$
+
+###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Equilibrium Properties and Spectra}}$
+
+<details>
+<summary> (2021) <b>Collective Neutrino Oscillations on a Quantum Computer</b> [<a href="https://arxiv.org/abs/2104.03273">arXiv</a>] [<a href="https://doi.org/10.1007/s11128-021-03348-x">DOI</a>] [<a href="https://inspirehep.net/literature/1856576">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1261678"> Kübra Yeter-Aydeniz</a>, <a href="https://inspirehep.net/authors/2035032"> Shikha Bangar</a>, <a href="https://inspirehep.net/authors/1035611"> George Siopsis</a>, <a href="https://inspirehep.net/authors/1959740"> Raphael C. Pooser</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2104.03273">arXiv:2104.03273</a>:</strong> 07 April 2021
++ <strong>Published in <a href="https://doi.org/10.1007/s11128-021-03348-x">Quant.Inf.Proc.</a>:</strong> 17 February 2022
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
 
@@ -6074,13 +6072,6 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2102.12556">arXiv:2102.12556</a>:</strong> 24 February 2021
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.104.063009">Phys. Rev. D 104, 063009 (2021)</a>:</strong> 03 September 2021
 + <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
-
-<details>
-<summary> (2021) <b>Collective Neutrino Oscillations on a Quantum Computer</b> [<a href="https://arxiv.org/abs/2104.03273">arXiv</a>] [<a href="https://doi.org/10.1007/s11128-021-03348-x">DOI</a>] [<a href="https://inspirehep.net/literature/1856576">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1261678"> Kübra Yeter-Aydeniz</a>, <a href="https://inspirehep.net/authors/2035032"> Shikha Bangar</a>, <a href="https://inspirehep.net/authors/1035611"> George Siopsis</a>, <a href="https://inspirehep.net/authors/1959740"> Raphael C. Pooser</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2104.03273">arXiv:2104.03273</a>:</strong> 07 April 2021
-+ <strong>Published in <a href="https://doi.org/10.1007/s11128-021-03348-x">Quant.Inf.Proc.</a>:</strong> 17 February 2022</details>
 
 <details>
 <summary> (2022) <b>Trapped-Ion Quantum Simulation of Collective Neutrino Oscillations</b> [<a href="https://arxiv.org/abs/2207.03189">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.107.023007">DOI</a>] [<a href="https://inspirehep.net/literature/2107140">INSPIRE</a>] <code>Expand</code> </summary>
@@ -6253,13 +6244,6 @@
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.110.045801">Phys.Rev.C</a>:</strong> 01 October 2024</details>
 
 <details>
-<summary> (2024) <b>Quantum Magic and Computational Complexity in the Neutrino Sector</b> [<a href="https://arxiv.org/abs/2411.04203">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.7.023228">DOI</a>] [<a href="https://inspirehep.net/literature/2846314">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1991921"> Ivan Chernyshev</a>, <a href="https://inspirehep.net/authors/1750573"> Caroline E.P. Robin</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2411.04203">arXiv:2411.04203</a>:</strong> 06 November 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.7.023228">Phys.Rev.Res.</a>:</strong> 04 June 2025</details>
-
-<details>
 <summary> (2024) <b>Exploring entanglement and spectral split correlations in three-flavor collective neutrino oscillations</b> [<a href="https://arxiv.org/abs/2411.05169">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.063038">DOI</a>] [<a href="https://inspirehep.net/literature/2846754">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1873686"> Pooja Siwach</a>, <a href="https://inspirehep.net/authors/1017575"> A. Baha Balantekin</a>, <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1780619"> Anna M. Suliga</a>
@@ -6286,13 +6270,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1016879"> Nicole F. Bell</a>, <a href="https://inspirehep.net/authors/992188"> Andrew A. Rawlinson</a>, <a href="https://inspirehep.net/authors/990111"> R.F. Sawyer</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/hep-ph/0304082">arXiv:hep-ph/0304082</a>:</strong> April 2003
 + <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2003.08.035">Phys.Lett.B</a>:</strong> 2003</details>
-
-<details>
-<summary> (2019) <b>Eigenvalues and eigenstates of the many-body collective neutrino oscillation problem</b> [<a href="https://arxiv.org/abs/1905.04386">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.99.123013">DOI</a>] [<a href="https://inspirehep.net/literature/1734404">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1017575"> A. Baha Balantekin</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/1905.04386">arXiv:1905.04386</a>:</strong> 10 May 2019
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.99.123013">Phys. Rev. D 99, 123013 (2019)</a>:</strong> 19 June 2019</details>
 
 <details>
 <summary> (2019) <b>Exact solution of quantum many-body collective neutrino flavor oscillations</b> [<a href="https://arxiv.org/abs/1905.13335">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.101.065805">DOI</a>] [<a href="https://inspirehep.net/literature/1737596">INSPIRE</a>] <code>Expand</code> </summary>
@@ -6329,22 +6306,32 @@
 + <strong>Published in <a href="https://doi.org/10.3847/1538-4357/ad393d">Astrophys.J.</a>:</strong> 28 May 2024</details>
 
 <details>
-<summary> (2024) <b>Pauli blocking: probing beyond-mean-field effects in neutrino flavor evolution</b> [<a href="https://arxiv.org/abs/2412.12268">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.083054">DOI</a>] [<a href="https://inspirehep.net/literature/2860385">INSPIRE</a>] <code>Expand</code> </summary>
+<summary> (2022) <b>Role of non-gaussian quantum fluctuations in neutrino entanglement</b> [<a href="https://arxiv.org/abs/2205.09384">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.106.123006">DOI</a>] [<a href="https://inspirehep.net/literature/2085172">INSPIRE</a>] <code>Expand</code> </summary>
 
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2860821"> Manuel Goimil-García</a>, <a href="https://inspirehep.net/authors/1061186"> Shashank Shalgar</a>, <a href="https://inspirehep.net/authors/1058384"> Irene Tamborra</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2412.12268">arXiv:2412.12268</a>:</strong> 16 December 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.083054">Phys. Rev. D 111 (2025) 8, 083054</a>:</strong> 15 April 2025</details>
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1001309"> Denis Lacroix</a>, <a href="https://inspirehep.net/authors/1017575"> A.B. Balantekin</a>, <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1873686"> Pooja Siwach</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2205.09384">arXiv:2205.09384</a>:</strong> 19 May 2022
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.123006">Phys.Rev.D</a>:</strong> 06 December 2022</details>
 
-###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Atomic, Molecular, and Nuclear Platforms}}$
+###  $\textbf{{\color{#5BC0EB}Quantum Information - Magic and Nonstabilizerness}}$
 
 <details>
-<summary> (2025) <b>Superradiant Interactions for Relic Detection with Entangled Nuclear Spins</b> [<a href="https://arxiv.org/abs/2508.20520">arXiv</a>] [<a href="https://doi.org/10.1103/z2d9-4gv6">DOI</a>] [<a href="https://inspirehep.net/literature/2964571">INSPIRE</a>] <code>Expand</code> </summary>
+<summary> (2024) <b>Quantum Magic and Computational Complexity in the Neutrino Sector</b> [<a href="https://arxiv.org/abs/2411.04203">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.7.023228">DOI</a>] [<a href="https://inspirehep.net/literature/2846314">INSPIRE</a>] <code>Expand</code> </summary>
 
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774098"> Marios Galanis</a>, <a href="https://inspirehep.net/authors/1880880"> Onur Hosten</a>, <a href="https://inspirehep.net/authors/1042861"> Asimina Arvanitaki</a>, <a href="https://inspirehep.net/authors/1011762"> Savas Dimopoulos</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2508.20520">arXiv:2508.20520</a>:</strong> 28 August 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/z2d9-4gv6">Phys.Rev.A</a>:</strong> 10 June 2026</details>
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1991921"> Ivan Chernyshev</a>, <a href="https://inspirehep.net/authors/1750573"> Caroline E.P. Robin</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2411.04203">arXiv:2411.04203</a>:</strong> 06 November 2024
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.7.023228">Phys.Rev.Res.</a>:</strong> 04 June 2025</details>
 
 ##  $\textbf{{\color{#9BC53D}Neutrino Physics - Mass and Double Beta Decay}}$
+
+###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
+
+<details>
+<summary> (2025) <b>Pathfinding Quantum Simulations of Neutrinoless Double-$β$ Decay</b> [<a href="https://arxiv.org/abs/2506.05757">arXiv</a>] [<a href="https://doi.org/10.1038/s41467-026-68536-8">DOI</a>] [<a href="https://inspirehep.net/literature/2931439">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1991921"> Ivan A. Chernyshev</a>, <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>, <a href="https://inspirehep.net/authors/1949385"> Andrii Maksymov</a>, <a href="https://inspirehep.net/authors/2755582"> Felix Tripier</a>, <a href="https://inspirehep.net/authors/1629920"> Miguel Angel Lopez-Ruiz</a>, <a href="https://inspirehep.net/authors/1871165"> Andrew Arrasmith</a>, <a href="https://inspirehep.net/authors/2708598"> Yvette de Sereville</a>, <a href="https://inspirehep.net/authors/1958981"> Aharon Brodutch</a> et al.
++ <strong>Posted on <a href="https://arxiv.org/abs/2506.05757">arXiv:2506.05757</a>:</strong> 06 June 2025
++ <strong>Published in <a href="https://doi.org/10.1038/s41467-026-68536-8">Nature Commun.</a>:</strong> 23 January 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Superconducting and Solid-State Platforms}}$
 
@@ -6625,13 +6612,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1908881"> V.A. S.V. Bittencourt</a>, <a href="https://inspirehep.net/authors/1016172"> M. Blasone</a>, <a href="https://inspirehep.net/authors/1423831"> S. De Siena</a>, <a href="https://inspirehep.net/authors/2014616"> C. Matrella</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2205.01601">arXiv:2205.01601</a>:</strong> 03 May 2022
 + <strong>Published in <a href="https://doi.org/10.1140/epjc/s10052-022-10508-5">Eur.Phys.J.C</a>:</strong> 27 June 2022</details>
-
-<details>
-<summary> (2022) <b>Role of non-gaussian quantum fluctuations in neutrino entanglement</b> [<a href="https://arxiv.org/abs/2205.09384">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.106.123006">DOI</a>] [<a href="https://inspirehep.net/literature/2085172">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1001309"> Denis Lacroix</a>, <a href="https://inspirehep.net/authors/1017575"> A.B. Balantekin</a>, <a href="https://inspirehep.net/authors/1880890"> Michael J. Cervia</a>, <a href="https://inspirehep.net/authors/1670780"> Amol V. Patwardhan</a>, <a href="https://inspirehep.net/authors/1873686"> Pooja Siwach</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2205.09384">arXiv:2205.09384</a>:</strong> 19 May 2022
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.123006">Phys.Rev.D</a>:</strong> 06 December 2022</details>
 
 <details>
 <summary> (2022) <b>Geuine tripartite entanglement in three-flavor neutrino oscillations</b> [<a href="https://arxiv.org/abs/2205.11058">arXiv</a>] [<a href="https://doi.org/10.1140/epjc/s10052-022-10759-2">DOI</a>] [<a href="https://inspirehep.net/literature/2086604">INSPIRE</a>] <code>Expand</code> </summary>
@@ -7214,6 +7194,13 @@
 ###  $\textbf{{\color{#5BC0EB}Quantum Sensors - Optomechanical and Levitated Platforms}}$
 
 <details>
+<summary> (2020) <b>Relative Acceleration Noise Mitigation for Entangling Masses via Quantum Gravity</b> [<a href="https://arxiv.org/abs/2007.15029">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.3.023178">DOI</a>] [<a href="https://inspirehep.net/literature/1809482">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1675653"> Marko Toroš</a>, <a href="https://inspirehep.net/authors/2515861"> Thomas W. Van De Kamp</a>, <a href="https://inspirehep.net/authors/1954957"> Ryan J. Marshman</a>, <a href="https://inspirehep.net/authors/1020879"> M.S. Kim</a>, <a href="https://inspirehep.net/authors/998165"> Anupam Mazumdar</a>, <a href="https://inspirehep.net/authors/1922919"> Sougato Bose</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2007.15029">arXiv:2007.15029</a>:</strong> 29 July 2020
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.3.023178">Phys.Rev.Res.</a>:</strong> 04 June 2021</details>
+
+<details>
 <summary> (2024) <b>Inertial Torsion Noise in Matter-Wave Interferometers for Gravity Experiments</b> [<a href="https://arxiv.org/abs/2404.15455">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.111.064004">DOI</a>] [<a href="https://inspirehep.net/literature/2780395">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1955434"> Meng-Zhi Wu</a>, <a href="https://inspirehep.net/authors/1675653"> Marko Toroš</a>, <a href="https://inspirehep.net/authors/1922919"> Sougato Bose</a>, <a href="https://inspirehep.net/authors/998165"> Anupam Mazumdar</a>
@@ -7254,13 +7241,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2059433"> Tobias Kirschbaum</a>, <a href="https://inspirehep.net/authors/997344"> Nikolay Minkov</a>, <a href="https://inspirehep.net/authors/1048590"> Adriana Pálffy</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2203.15639">arXiv:2203.15639</a>:</strong> 29 March 2022
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.105.064313">Phys.Rev.C</a>:</strong> 24 June 2022</details>
-
-<details>
-<summary> (2024) <b>Coherent dynamics of a nuclear-spin-isomer superposition</b> [<a href="https://arxiv.org/abs/2409.13322">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevResearch.7.013274">DOI</a>] [<a href="https://inspirehep.net/literature/2831177">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2576257"> Tamar Levin</a>, <a href="https://inspirehep.net/authors/2295616"> Ziv Meir</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2409.13322">arXiv:2409.13322</a>:</strong> 20 September 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevResearch.7.013274">Phys.Rev.Res.</a>:</strong> 17 March 2025</details>
 
 ##  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Structure}}$
 
@@ -7502,13 +7482,6 @@
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement Entropy and Complexity}}$
 
 <details>
-<summary> (2014) <b>Predicting magic numbers of nuclei with semi-realistic nucleon-nucleon interactions</b> [<a href="https://arxiv.org/abs/1401.8033">arXiv</a>] [<a href="https://doi.org/10.1093/ptep/ptu027">DOI</a>] [<a href="https://inspirehep.net/literature/1279805">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1021861"> H. Nakada</a>, <a href="https://inspirehep.net/authors/2181742"> K. Sugiura</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/1401.8033">arXiv:1401.8033</a>:</strong> 30 January 2014
-+ <strong>Published in <a href="https://doi.org/10.1093/ptep/ptu027">PTEP</a>:</strong> 01 March 2014</details>
-
-<details>
 <summary> (2015) <b>Entanglement entropy and Schmidt number as measures of delocalization of $\alpha$ clusters in one-dimensional nuclear systems</b> [<a href="https://arxiv.org/abs/1501.06639">arXiv</a>] [<a href="https://doi.org/10.1093/ptep/ptv050">DOI</a>] [<a href="https://inspirehep.net/literature/1341302">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1003784"> Yoshiko Kanada-En'yo</a>
@@ -7583,8 +7556,6 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2409.12064">arXiv:2409.12064</a>:</strong> 18 September 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevC.111.034317">Phys.Rev.C</a>:</strong> 11 March 2025</details>
 
-###  $\textbf{{\color{#5BC0EB}Quantum Information - State Tomography and Characterization}}$
-
 <details>
 <summary> (2024) <b>The Magic in Nuclear and Hypernuclear Forces</b> [<a href="https://arxiv.org/abs/2405.10268">arXiv</a>] [<a href="https://doi.org/10.1103/r8rq-y9tb">DOI</a>] [<a href="https://inspirehep.net/literature/3072426">INSPIRE</a>] <code>Expand</code> </summary>
 
@@ -7621,13 +7592,6 @@
 ##  $\textbf{{\color{#9BC53D}Nuclear Many-Body Physics - Nuclear Reactions and Response}}$
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Equilibrium Properties and Spectra}}$
-
-<details>
-<summary> (2021) <b>Imaginary Time Propagation on a Quantum Chip</b> [<a href="https://arxiv.org/abs/2102.12260">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.105.022440">DOI</a>] [<a href="https://inspirehep.net/literature/1848334">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939728"> Francesco Turro</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>, <a href="https://inspirehep.net/authors/1939730"> Valentina Amitrano</a>, <a href="https://inspirehep.net/authors/1939731"> Piero Luchi</a>, <a href="https://inspirehep.net/authors/1073455"> Kyle A. Wendt</a>, <a href="https://inspirehep.net/authors/1916503"> Jonathan L. DuBois</a>, <a href="https://inspirehep.net/authors/1033966"> Sofia Quaglioni</a>, <a href="https://inspirehep.net/authors/1423891"> Francesco Pederiva</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2102.12260">arXiv:2102.12260</a>:</strong> 24 February 2021
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.022440">Phys.Rev.A</a>:</strong> 28 February 2022</details>
 
 <details>
 <summary> (2024) <b>Nuclear scattering via quantum computing</b> [<a href="https://arxiv.org/abs/2401.17138">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevC.109.064623">DOI</a>] [<a href="https://inspirehep.net/literature/2753138">INSPIRE</a>] <code>Expand</code> </summary>
@@ -7692,25 +7656,11 @@
 + <strong>Published in <a href="https://doi.org/10.1140/epja/s10050-023-00952-6">Eur.Phys.J.A</a>:</strong> 09 March 2023</details>
 
 <details>
-<summary> (2023) <b>A linear response framework for simulating bosonic and fermionic correlation functions illustrated on quantum computers</b> [<a href="https://arxiv.org/abs/2302.10219">arXiv</a>] [<a href="https://doi.org/10.1038/s41467-024-47729-z">DOI</a>] [<a href="https://inspirehep.net/literature/2635084">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2057402"> Efekan Kökcü</a>, <a href="https://inspirehep.net/authors/2635085"> Heba A. Labib</a>, <a href="https://inspirehep.net/authors/1059675"> J.K. Freericks</a>, <a href="https://inspirehep.net/authors/1947961"> Alexander F. Kemper</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2302.10219">arXiv:2302.10219</a>:</strong> 20 February 2023
-+ <strong>Published in <a href="https://doi.org/10.1038/s41467-024-47729-z">Nature Commun.</a>:</strong> 08 May 2024</details>
-
-<details>
 <summary> (2024) <b>Solving reaction dynamics with quantum computing algorithms</b> [<a href="https://arxiv.org/abs/2404.00202">arXiv</a>] [<a href="https://doi.org/10.1103/vs78-kwgz">DOI</a>] [<a href="https://inspirehep.net/literature/2772871">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1806297"> Ronen Weiss</a>, <a href="https://inspirehep.net/authors/1648701"> Alessandro Baroni</a>, <a href="https://inspirehep.net/authors/1014478"> Joseph Carlson</a>, <a href="https://inspirehep.net/authors/1027452"> Ionel Stetcu</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2404.00202">arXiv:2404.00202</a>:</strong> 29 March 2024
 + <strong>Published in <a href="https://doi.org/10.1103/vs78-kwgz">Physical Review C 111, 064004 (2025)</a>:</strong> 25 June 2025</details>
-
-<details>
-<summary> (2024) <b>An efficient quantum algorithm for generation of ab initio n-th order susceptibilities for non-linear spectroscopies</b> [<a href="https://arxiv.org/abs/2404.01454">arXiv</a>] [<a href="https://doi.org/10.1038/s41534-025-01026-9">DOI</a>] [<a href="https://inspirehep.net/literature/2773547">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2084219"> Tyler Kharazi</a>, <a href="https://inspirehep.net/authors/2118167"> Torin F. Stetina</a>, <a href="https://inspirehep.net/authors/1948201"> Liwen Ko</a>, <a href="https://inspirehep.net/authors/1949972"> Guang Hao Low</a>, <a href="https://inspirehep.net/authors/1897289"> K. Birgitta Whaley</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2404.01454">arXiv:2404.01454</a>:</strong> 01 April 2024
-+ <strong>Published in <a href="https://doi.org/10.1038/s41534-025-01026-9">npj Quantum Inf.</a>:</strong> 09 June 2025</details>
 
 <details>
 <summary> (2024) <b>Quantum Simulation of Nuclear Linear Response</b> [<a href="https://doi.org/10.1109/QCE60285.2024.10308">DOI</a>] [<a href="https://inspirehep.net/literature/2868480">INSPIRE</a>] <code>Expand</code><br> </summary>
@@ -7725,13 +7675,15 @@
 + <strong>Posted on <a href="https://arxiv.org/abs/2506.06511">arXiv:2506.06511</a>:</strong> 06 June 2025
 + <strong>Published in <a href="https://doi.org/10.1103/dc17-4zjy">Phys.Rev.D</a>:</strong> 01 April 2026</details>
 
-<details>
-<summary> (2026) <b>Benchmarking quantum simulation with neutron-scattering experiments</b> [<a href="https://arxiv.org/abs/2603.15608">arXiv</a>] [<a href="https://inspirehep.net/literature/3129786">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2226912"> Yi-Ting Lee</a>, <a href="https://inspirehep.net/authors/2687921"> Keerthi Kumaran</a>, <a href="https://inspirehep.net/authors/1968961"> Bibek Pokharel</a>, <a href="https://inspirehep.net/authors/1868455"> Allen Scheie</a>, <a href="https://inspirehep.net/authors/1991819"> Colin L. Sarkis</a>, <a href="https://inspirehep.net/authors/1872850"> David A. Tennant</a>, <a href="https://inspirehep.net/authors/1873520"> Travis Humble</a>, <a href="https://inspirehep.net/authors/1886802"> André Schleife</a>, <a href="https://inspirehep.net/authors/2016716"> Abhinav Kandala</a>, <a href="https://inspirehep.net/authors/1970078"> Arnab Banerjee</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2603.15608">arXiv:2603.15608</a>:</strong> 16 March 2026</details>
-
 ###  $\textbf{{\color{#5BC0EB}Quantum Computing Methods - State Preparation Protocols}}$
+
+<details>
+<summary> (2021) <b>Imaginary Time Propagation on a Quantum Chip</b> [<a href="https://arxiv.org/abs/2102.12260">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevA.105.022440">DOI</a>] [<a href="https://inspirehep.net/literature/1848334">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939728"> Francesco Turro</a>, <a href="https://inspirehep.net/authors/1514679"> Alessandro Roggero</a>, <a href="https://inspirehep.net/authors/1939730"> Valentina Amitrano</a>, <a href="https://inspirehep.net/authors/1939731"> Piero Luchi</a>, <a href="https://inspirehep.net/authors/1073455"> Kyle A. Wendt</a>, <a href="https://inspirehep.net/authors/1916503"> Jonathan L. DuBois</a>, <a href="https://inspirehep.net/authors/1033966"> Sofia Quaglioni</a>, <a href="https://inspirehep.net/authors/1423891"> Francesco Pederiva</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2102.12260">arXiv:2102.12260</a>:</strong> 24 February 2021
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevA.105.022440">Phys.Rev.A</a>:</strong> 28 February 2022
++ <strong>Methods:</strong> <a href="../README.md#qis-method-amplitude-amplification">Amplitude Amplification</a></details>
 
 <details>
 <summary> (2023) <b>Towards Quantum Simulation of Bound States Scattering</b> [<a href="https://arxiv.org/abs/2305.07692">arXiv</a>] [<a href="https://doi.org/10.1103/PRXQuantum.5.020311">DOI</a>] [<a href="https://inspirehep.net/literature/2659656">INSPIRE</a>] <code>Expand</code> </summary>
@@ -7758,15 +7710,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2169095"> Qiaofeng Liu</a>, <a href="https://inspirehep.net/authors/999724"> Ian Low</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2312.02289">arXiv:2312.02289</a>:</strong> 04 December 2023
 + <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2024.138899">Phys.Lett.B 856 (2024) 138899</a>:</strong> 23 July 2024</details>
-
-###  $\textbf{{\color{#5BC0EB}Quantum Information - State Tomography and Characterization}}$
-
-<details>
-<summary> (2025) <b>Anti-Flatness and Non-Local Magic in Two-Particle Scattering Processes</b> [<a href="https://arxiv.org/abs/2510.23426">arXiv</a>] [<a href="https://doi.org/10.1103/hvft-hk9p">DOI</a>] [<a href="https://inspirehep.net/literature/3179359">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1750573"> Caroline E.P. Robin</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2510.23426">arXiv:2510.23426</a>:</strong> 27 October 2025
-+ <strong>Published in <a href="https://doi.org/10.1103/hvft-hk9p">Phys. Rev. D 114, 014007 (2026)</a>:</strong> 01 July 2026</details>
 
 ###  $\textbf{{\color{#5BC0EB}Crosslists}}$
 
@@ -9103,6 +9046,15 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1963346"> Shilpa Jangid</a>, <a href="https://inspirehep.net/authors/1045126"> Hiroshi Okada</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2610.09751">arXiv:2610.09751</a>:</strong> 07 October 2026</details>
 
+###  $\textbf{{\color{#5BC0EB}Quantum Information - Magic and Nonstabilizerness}}$
+
+<details>
+<summary> (2025) <b>Anti-Flatness and Non-Local Magic in Two-Particle Scattering Processes</b> [<a href="https://arxiv.org/abs/2510.23426">arXiv</a>] [<a href="https://doi.org/10.1103/hvft-hk9p">DOI</a>] [<a href="https://inspirehep.net/literature/3179359">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1750573"> Caroline E.P. Robin</a>, <a href="https://inspirehep.net/authors/990160"> Martin J. Savage</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2510.23426">arXiv:2510.23426</a>:</strong> 27 October 2025
++ <strong>Published in <a href="https://doi.org/10.1103/hvft-hk9p">Phys. Rev. D 114, 014007 (2026)</a>:</strong> 01 July 2026</details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - State Tomography and Characterization}}$
 
 <details>
@@ -9151,21 +9103,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1511966"> Cameron V. Cogburn</a>, <a href="https://inspirehep.net/authors/1728369"> Sebastian Grieninger</a>, <a href="https://inspirehep.net/authors/1003098"> Dmitri E. Kharzeev</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2606.02574">arXiv:2606.02574</a>:</strong> 01 June 2026
 + <strong>Methods:</strong> <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
-
-###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
-
-<details>
-<summary> (2025) <b>Universal framework with exponential speedup for the quantum simulation of quantum field theories including QCD</b> [<a href="https://arxiv.org/abs/2506.18966">arXiv</a>] [<a href="https://inspirehep.net/literature/2938319">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1877311"> Jad C. Halimeh</a>, <a href="https://inspirehep.net/authors/1028942"> Masanori Hanada</a>, <a href="https://inspirehep.net/authors/1042229"> Shunji Matsuura</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2506.18966">arXiv:2506.18966</a>:</strong> 23 June 2025</details>
-
-<details>
-<summary> (2026) <b>Quantum Simulation of QCD in Axial Gauge</b> [<a href="https://arxiv.org/abs/2608.16783">arXiv</a>] [<a href="https://doi.org/10.1103/64qx-5xts">DOI</a>] [<a href="https://inspirehep.net/literature/3191799">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1470862"> Xiaojun Yao</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2608.16783">arXiv:2608.16783</a>:</strong> 17 August 2026
-+ <strong>Published in <a href="https://doi.org/10.1103/64qx-5xts">Phys. Rev. D 114, 094507 (2026)</a>:</strong> 01 November 2026</details>
 
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
 
@@ -9237,13 +9174,6 @@
 + <strong>Published in <a href="https://doi.org/10.1103/6ycn-x3yj">Phys.Rev.D</a>:</strong> 01 March 2026</details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement Entropy and Complexity}}$
-
-<details>
-<summary> (2011) <b>Gluon saturation and entropy production in proton proton collisions</b> [<a href="https://arxiv.org/abs/1103.3654">arXiv</a>] [<a href="https://doi.org/10.1016/j.physletb.2011.09.113">DOI</a>] [<a href="https://inspirehep.net/literature/893119">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1031592"> Krzysztof Kutak</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/1103.3654">arXiv:1103.3654</a>:</strong> March 2011
-+ <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2011.09.113">Phys.Lett.B</a>:</strong> 11 November 2011</details>
 
 <details>
 <summary> (2015) <b>Entanglement entropy and entropy production in the Color Glass Condensate framework</b> [<a href="https://arxiv.org/abs/1506.05394">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.92.034016">DOI</a>] [<a href="https://inspirehep.net/literature/1376499">INSPIRE</a>] <code>Expand</code> </summary>
@@ -9733,6 +9663,13 @@
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Real-Time Dynamics}}$
 
 <details>
+<summary> (2022) <b>Medium induced jet broadening in a quantum computer</b> [<a href="https://arxiv.org/abs/2208.06750">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.106.074013">DOI</a>] [<a href="https://inspirehep.net/literature/2136025">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939919"> João Barata</a>, <a href="https://inspirehep.net/authors/1436462"> Xiaojian Du</a>, <a href="https://inspirehep.net/authors/1837184"> Meijian Li</a>, <a href="https://inspirehep.net/authors/2094301"> Wenyang Qian</a>, <a href="https://inspirehep.net/authors/990566"> Carlos A. Salgado</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2208.06750">arXiv:2208.06750</a>:</strong> 13 August 2022
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.106.074013">Phys. Rev. D 106, 074013 (2022)</a>:</strong> 01 October 2022</details>
+
+<details>
 <summary> (2021) <b>First steps towards the quantum simulation of jet quenching</b> [<a href="https://arxiv.org/abs/2110.02586">arXiv</a>] [<a href="https://doi.org/10.22323/1.398.0294">DOI</a>] [<a href="https://inspirehep.net/literature/1939482">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939919"> João Barata</a>, <a href="https://inspirehep.net/authors/990566"> Carlos A. Salgado</a>
@@ -9769,13 +9706,6 @@
 ###  $\textbf{{\color{#5BC0EB}Simulation of Quantum Systems - Matrix Elements and Correlation Functions}}$
 
 <details>
-<summary> (2025) <b>Quantum simulation of scattering amplitudes and interferences in perturbative QCD</b> [<a href="https://arxiv.org/abs/2507.07194">arXiv</a>] [<a href="https://doi.org/10.1140/epjc/s10052-026-16121-0">DOI</a>] [<a href="https://inspirehep.net/literature/2944584">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1674622"> Herschel A. Chawdhry</a>, <a href="https://inspirehep.net/authors/1274709"> Mathieu Pellen</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2507.07194">arXiv:2507.07194</a>:</strong> 09 July 2025
-+ <strong>Published in <a href="https://doi.org/10.1140/epjc/s10052-026-16121-0">Eur.Phys.J.C</a>:</strong> 11 August 2026</details>
-
-<details>
 <summary> (2025) <b>Quantum Computing Hadron Fragmentation Functions in Light-Front Chromodynamics</b> [<a href="https://arxiv.org/abs/2510.18869">arXiv</a>] [<a href="https://doi.org/10.1103/4grj-x7xv">DOI</a>] [<a href="https://inspirehep.net/literature/3071711">INSPIRE</a>] <code>Expand</code> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/3088440"> Juan José Gálvez-Viruet</a>, <a href="https://inspirehep.net/authors/999970"> Felipe J. Llanes-Estrada</a>, <a href="https://inspirehep.net/authors/3147775"> Nicolás Martínez de Arenaza</a>, <a href="https://inspirehep.net/authors/1066141"> María Gómez-Rocha</a>, <a href="https://inspirehep.net/authors/1057163"> Timothy J. Hobbs</a>
@@ -9797,14 +9727,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1674622"> Herschel A. Chawdhry</a>, <a href="https://inspirehep.net/authors/1274709"> Mathieu Pellen</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2303.04818">arXiv:2303.04818</a>:</strong> 08 March 2023
 + <strong>Published in <a href="https://doi.org/10.21468/SciPostPhys.15.5.205">SciPost Phys. 15, 205 (2023)</a>:</strong> 24 November 2023</details>
-
-<details>
-<summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://doi.org/10.1103/tlnp-42yg">DOI</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2603.15621">arXiv:2603.15621</a>:</strong> 16 March 2026
-+ <strong>Published in <a href="https://doi.org/10.1103/tlnp-42yg">Phys. Rev. D 114 (2026) 11, 114502</a>:</strong> 01 December 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Entanglement and Bell Nonlocality}}$
 
