@@ -2717,6 +2717,13 @@
 + <strong>Published in <a href="https://doi.org/10.1038/s41598-021-01552-4">Sci.Rep.</a>:</strong> 24 November 2021
 + <strong>Methods:</strong> <a href="../README.md#qis-method-amplitude-amplification">Amplitude Amplification</a></details>
 
+<details>
+<summary> (2021) <b>Leveraging Quantum Annealer to identify an Event-topology at High Energy Colliders</b> [<a href="https://arxiv.org/abs/2111.07806">arXiv</a>] [<a href="https://inspirehep.net/literature/1968730">INSPIRE</a>] <code>Expand</code><br> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774792"> Minho Kim</a>, <a href="https://inspirehep.net/authors/1002530"> Pyungwon Ko</a>, <a href="https://inspirehep.net/authors/1912367"> Jae-hyeon Park</a>, <a href="https://inspirehep.net/authors/1023777"> Myeonghun Park</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2111.07806">arXiv:2111.07806</a>:</strong> 15 November 2021
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
+
 ###  $\textbf{{\color{#5BC0EB}Quantum Computing Methods - Quantum Circuits and Subroutines}}$
 
 <details>
@@ -3418,13 +3425,6 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1391242"> Diogo Pires</a>, <a href="https://inspirehep.net/authors/1889150"> Yasser Omar</a>, <a href="https://inspirehep.net/authors/989412"> João Seixas</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2012.14514">arXiv:2012.14514</a>:</strong> 28 December 2020
 + <strong>Published in <a href="https://doi.org/10.1016/j.physletb.2023.138000">Phys.Lett.B</a>:</strong> 13 June 2023
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
-
-<details>
-<summary> (2021) <b>Leveraging Quantum Annealer to identify an Event-topology at High Energy Colliders</b> [<a href="https://arxiv.org/abs/2111.07806">arXiv</a>] [<a href="https://inspirehep.net/literature/1968730">INSPIRE</a>] <code>Expand</code><br> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1774792"> Minho Kim</a>, <a href="https://inspirehep.net/authors/1002530"> Pyungwon Ko</a>, <a href="https://inspirehep.net/authors/1912367"> Jae-hyeon Park</a>, <a href="https://inspirehep.net/authors/1023777"> Myeonghun Park</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2111.07806">arXiv:2111.07806</a>:</strong> 15 November 2021
 + <strong>Methods:</strong> <a href="../README.md#qis-method-quantum-annealing">Quantum Annealing</a></details>
 
 <details>
@@ -4317,7 +4317,8 @@
 <summary> (2019) <b>Site-by-site quantum state preparation algorithm for preparing vacua of fermionic lattice field theories</b> [<a href="https://arxiv.org/abs/1911.03505">arXiv</a>] [<a href="https://inspirehep.net/literature/1764174">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2098193"> Ali Hamed Moosavian</a>, <a href="https://inspirehep.net/authors/2469470"> James R. Garrison</a>, <a href="https://inspirehep.net/authors/1030375"> Stephen P. Jordan</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/1911.03505">arXiv:1911.03505</a>:</strong> 08 November 2019</details>
++ <strong>Posted on <a href="https://arxiv.org/abs/1911.03505">arXiv:1911.03505</a>:</strong> 08 November 2019
++ <strong>Methods:</strong> <a href="../README.md#qis-method-amplitude-amplification">Amplitude Amplification</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a></details>
 
 <details>
 <summary> (2020) <b>State preparation and measurement in a quantum simulation of the O(3) sigma model</b> [<a href="https://arxiv.org/abs/2006.15746">arXiv</a>] [<a href="https://doi.org/10.1103/PhysRevD.102.114514">DOI</a>] [<a href="https://inspirehep.net/literature/1803554">INSPIRE</a>] <code>Expand</code> </summary>
@@ -5620,7 +5621,8 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1706722"> James Ingoldby</a>, <a href="https://inspirehep.net/authors/1045921"> Michael Spannowsky</a>, <a href="https://inspirehep.net/authors/2918997"> Timur Sypchenko</a>, <a href="https://inspirehep.net/authors/1821879"> Simon Williams</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.19022">arXiv:2407.19022</a>:</strong> 26 July 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.110.096016">Phys. Rev. D 110 (2024), 096016</a>:</strong> 01 November 2024</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.110.096016">Phys. Rev. D 110 (2024), 096016</a>:</strong> 01 November 2024
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Computing Methods - State Preparation Protocols}}$
 
@@ -6092,7 +6094,8 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1939728"> Francesco Turro</a>, <a href="https://inspirehep.net/authors/1991921"> Ivan A. Chernyshev</a>, <a href="https://inspirehep.net/authors/2572066"> Ramya Bhaskar</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.13914">arXiv:2407.13914</a>:</strong> 18 July 2024
-+ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.043038">Phys. Rev. D 111, 043038 (2025)</a>:</strong> 15 February 2025</details>
++ <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.043038">Phys. Rev. D 111, 043038 (2025)</a>:</strong> 15 February 2025
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a></details>
 
 <details>
 <summary> (2025) <b>Collective Neutrino Oscillations in Three Flavors on Qubit and Qutrit Processors</b> [<a href="https://arxiv.org/abs/2503.00607">arXiv</a>] [<a href="https://doi.org/10.1103/gjr1-lf8s">DOI</a>] [<a href="https://inspirehep.net/literature/2896308">INSPIRE</a>] <code>Expand</code> </summary>
@@ -6666,13 +6669,6 @@
 + <strong>Published in <a href="https://doi.org/10.1016/j.nuclphysb.2025.117263">Nucl.Phys.B</a>:</strong> 18 December 2025</details>
 
 <details>
-<summary> (2024) <b>Two Flavour Neutrino Oscillation in Matter and Quantum Entanglement</b> [<a href="https://arxiv.org/abs/2410.09137">arXiv</a>] [<a href="https://doi.org/10.1142/s021974992540009x">DOI</a>] [<a href="https://inspirehep.net/literature/2839690">INSPIRE</a>] <code>Expand</code> </summary>
-
-+ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1039975"> Bipin Singh Koranga</a>, <a href="https://inspirehep.net/authors/3115378"> Baktiar Wasir Farooq</a>
-+ <strong>Posted on <a href="https://arxiv.org/abs/2410.09137">arXiv:2410.09137</a>:</strong> 11 October 2024
-+ <strong>Published in <a href="https://doi.org/10.1142/s021974992540009x">Int. J. Quantum Inf, 23 (2025)</a>:</strong> 18 December 2025</details>
-
-<details>
 <summary> (2024) <b>Gravitational effects on quantum correlations in three-flavor neutrino oscillations</b> [<a href="https://doi.org/10.1140/epjc/s10052-024-13493-z">DOI</a>] [<a href="https://inspirehep.net/literature/2844810">INSPIRE</a>] <code>Expand</code><br> </summary>
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/2696410"> Guang-Jie Wang</a>, <a href="https://inspirehep.net/authors/1518187"> Li-Juan Li</a>, <a href="https://inspirehep.net/authors/1273268"> Tao Wu</a>, <a href="https://inspirehep.net/authors/1905249"> Xue-Ke Song</a>, <a href="https://inspirehep.net/authors/1318421"> Liu Ye</a>, <a href="https://inspirehep.net/authors/1905250"> Dong Wang</a>
@@ -6762,6 +6758,13 @@
 
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1507738"> S. Joshi</a>, <a href="https://inspirehep.net/authors/1004563"> S.R. Jain</a>
 + <strong>Published: </strong>2019</details>
+
+<details>
+<summary> (2024) <b>Two Flavour Neutrino Oscillation in Matter and Quantum Entanglement</b> [<a href="https://arxiv.org/abs/2410.09137">arXiv</a>] [<a href="https://doi.org/10.1142/s021974992540009x">DOI</a>] [<a href="https://inspirehep.net/literature/2839690">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1039975"> Bipin Singh Koranga</a>, <a href="https://inspirehep.net/authors/3115378"> Baktiar Wasir Farooq</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2410.09137">arXiv:2410.09137</a>:</strong> 11 October 2024
++ <strong>Published in <a href="https://doi.org/10.1142/s021974992540009x">Int. J. Quantum Inf, 23 (2025)</a>:</strong> 18 December 2025</details>
 
 ###  $\textbf{{\color{#5BC0EB}Quantum Information - Open Quantum Systems and Decoherence}}$
 

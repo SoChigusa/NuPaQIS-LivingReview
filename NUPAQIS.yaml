@@ -933,7 +933,7 @@
   QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-# ----- Data Analysis - Event Classification (30 primary) -----
+# ----- Data Analysis - Event Classification (31 primary) -----
 
 
 - ID: 3070428
@@ -1083,6 +1083,11 @@
   QIS_Categories: Quantum Machine Learning - Classification and Regression
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
+- ID: 1968730
+  NUPA_Categories: Data Analysis - Event Classification
+  QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
+  QIS_Methods: Noise Mitigation; Quantum Annealing
+
 # ----- Data Analysis - Event Generation and Simulation (29 primary) -----
 
 
@@ -1228,7 +1233,7 @@
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation
 
-# ----- Data Analysis - Jet Reconstruction (22 primary) -----
+# ----- Data Analysis - Jet Reconstruction (21 primary) -----
 
 
 - ID: 2933317
@@ -1237,11 +1242,6 @@
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
 - ID: 1838791
-  NUPA_Categories: Data Analysis - Jet Reconstruction
-  QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
-  QIS_Methods: Quantum Annealing
-
-- ID: 1968730
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
   QIS_Methods: Quantum Annealing
@@ -2420,6 +2420,7 @@
 - ID: 1764174
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
   QIS_Categories: Quantum Computing Methods - State Preparation Protocols
+  QIS_Methods: Amplitude Amplification; Tensor Networks
 
 - ID: 1777907
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2637,6 +2638,7 @@
 - ID: 2811633
   NUPA_Categories: Lattice Field Theories - Schwinger Model
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
+  QIS_Methods: Noise Mitigation
 
 - ID: 3103920
   NUPA_Categories: Lattice Field Theories - Schwinger Model
@@ -2710,6 +2712,7 @@
 - ID: 2809312
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
+  QIS_Methods: Noise Mitigation
 
 - ID: 2896308
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -3049,7 +3052,7 @@
 
 - ID: 2839690
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2844810
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
