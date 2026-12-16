@@ -1,5 +1,5 @@
 ---
-# ----- Dark Matter - Axion-Electron Coupling (9 primary) -----
+# ----- Dark Matter - Axion-Electron Coupling (8 primary) -----
 
 - ID: 2784195
   Paper_Type: Review
@@ -22,10 +22,6 @@
   NUPA_Categories: Dark Matter - Axion-Electron Coupling; Dark Matter - Dark Photons and Hidden Sectors
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
-- ID: 2806451
-  NUPA_Categories: Dark Matter - Axion-Electron Coupling; Dark Matter - Axion-Nucleon and EDM Coupling
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
-
 - ID: 2863928
   NUPA_Categories: Dark Matter - Axion-Electron Coupling; Dark Matter - Dark Photons and Hidden Sectors; Dark Matter - Scalar Dark Matter; Dark Matter - Particle-like Dark Matter
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
@@ -36,10 +32,14 @@
 
 - ID: 1777123
   NUPA_Categories: Dark Matter - Axion-Electron Coupling
-  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits; Quantum Sensors - Superconducting and Solid-State Platforms
+  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
-# ----- Dark Matter - Axion-Nucleon and EDM Coupling (17 primary) -----
+# ----- Dark Matter - Axion-Nucleon and EDM Coupling (18 primary) -----
 
+
+- ID: 2806451
+  NUPA_Categories: Dark Matter - Axion-Nucleon and EDM Coupling
+  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
 - ID: 2698791
   NUPA_Categories: Dark Matter - Axion-Nucleon and EDM Coupling
@@ -110,7 +110,7 @@
   NUPA_Categories: Dark Matter - Axion-Nucleon and EDM Coupling
   QIS_Categories: Quantum Sensors - Atomic, Molecular, and Nuclear Platforms
 
-# ----- Dark Matter - Axion-Photon Coupling (85 primary) -----
+# ----- Dark Matter - Axion-Photon Coupling (80 primary) -----
 
 
 - ID: 3079074
@@ -298,10 +298,6 @@
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
-- ID: 2069751
-  NUPA_Categories: Dark Matter - Axion-Photon Coupling
-  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
-
 - ID: 2074485
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
@@ -366,10 +362,6 @@
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
-- ID: 2918582
-  NUPA_Categories: Dark Matter - Axion-Photon Coupling
-  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
-
 - ID: 3079076
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
@@ -415,17 +407,9 @@
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
 
-- ID: 1495011
-  NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
-
 - ID: 1784218
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
-
-- ID: 1813617
-  NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
 
 - ID: 2674343
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
@@ -441,26 +425,38 @@
 
 - ID: 2822125
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
 - ID: 2827046
   NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
-- ID: 3033986
-  NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
-
 - ID: 3075408
   NUPA_Categories: Dark Matter - Axion-Photon Coupling; Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits; Quantum Metrology - Entanglement-Enhanced Sensing
 
 - ID: 2916524
   NUPA_Categories: Dark Matter - Axion-Photon Coupling
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
-# ----- Dark Matter - Dark Photons and Hidden Sectors (25 primary) -----
+# ----- Dark Matter - Dark Photons and Hidden Sectors (29 primary) -----
 
+
+- ID: 2069751
+  NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
+
+- ID: 1495011
+  NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
+
+- ID: 1813617
+  NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
+  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
+
+- ID: 3033986
+  NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
+  QIS_Categories: Quantum Metrology - Entanglement-Enhanced Sensing
 
 - ID: 2073078
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
@@ -548,11 +544,11 @@
 
 - ID: 2867866
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors; Dark Matter - Axion-Photon Coupling
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
 - ID: 2923459
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors
-  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms; Quantum Sensors - Resonant Cavities and Circuits
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
 - ID: 3069163
   NUPA_Categories: Dark Matter - Dark Photons and Hidden Sectors; Dark Matter - Axion-Photon Coupling
@@ -933,7 +929,7 @@
   QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-# ----- Data Analysis - Event Classification (31 primary) -----
+# ----- Data Analysis - Event Classification (30 primary) -----
 
 
 - ID: 3070428
@@ -1063,11 +1059,6 @@
   QIS_Categories: Quantum Machine Learning - Classification and Regression
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-- ID: 2787486
-  NUPA_Categories: Data Analysis - Event Classification
-  QIS_Categories: Quantum Machine Learning - Classification and Regression
-  QIS_Methods: Variational Quantum Algorithms (VQA)
-
 - ID: 2937152
   NUPA_Categories: Data Analysis - Event Classification
   QIS_Categories: Quantum Machine Learning - Classification and Regression
@@ -1088,7 +1079,7 @@
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
   QIS_Methods: Noise Mitigation; Quantum Annealing
 
-# ----- Data Analysis - Event Generation and Simulation (29 primary) -----
+# ----- Data Analysis - Event Generation and Simulation (28 primary) -----
 
 
 - ID: 1843063
@@ -1105,11 +1096,6 @@
   NUPA_Categories: Data Analysis - Event Generation and Simulation
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
   QIS_Methods: Amplitude Amplification
-
-- ID: 2744332
-  NUPA_Categories: Data Analysis - Event Generation and Simulation
-  QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
-  QIS_Methods: Variational Quantum Algorithms (VQA); Amplitude Estimation
 
 - ID: 1728687
   NUPA_Categories: Data Analysis - Event Generation and Simulation
@@ -1236,6 +1222,11 @@
 # ----- Data Analysis - Jet Reconstruction (21 primary) -----
 
 
+- ID: 2787486
+  NUPA_Categories: Data Analysis - Jet Reconstruction
+  QIS_Categories: Quantum Machine Learning - Classification and Regression
+  QIS_Methods: Variational Quantum Algorithms (VQA)
+
 - ID: 2933317
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Machine Learning - Representation Learning and Anomaly Detection
@@ -1290,10 +1281,6 @@
   NUPA_Categories: Data Analysis - Jet Reconstruction
   QIS_Categories: Quantum Search, Optimization and Estimation - Search and Combinatorial Optimization
   QIS_Methods: Variational Quantum Algorithms (VQA)
-
-- ID: 2849124
-  NUPA_Categories: Data Analysis - Jet Reconstruction; Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2656704
   NUPA_Categories: Data Analysis - Jet Reconstruction; Data Analysis - Event Classification
@@ -1482,7 +1469,7 @@
   QIS_Categories: Quantum Machine Learning - Classification and Regression
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-# ----- Experimental Techniques - Detector Technologies (13 primary) -----
+# ----- Experimental Techniques - Detector Technologies (14 primary) -----
 
 
 - ID: 1750596
@@ -1543,6 +1530,10 @@
   NUPA_Categories: Experimental Techniques - Detector Technologies; Dark Matter - Axion-Nucleon and EDM Coupling; Dark Matter - Dark Photons and Hidden Sectors
   QIS_Categories: Quantum Sensors - Atomic, Molecular, and Nuclear Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
 
+- ID: 2816334
+  NUPA_Categories: Experimental Techniques - Detector Technologies; Dark Matter - Axion-Electron Coupling; Dark Matter - Axion-Nucleon and EDM Coupling
+  QIS_Categories: Quantum Sensors - Atomic, Molecular, and Nuclear Platforms
+
 # ----- Field Theory - Cosmological Backgrounds (8 primary) -----
 
 
@@ -1585,11 +1576,6 @@
 # ----- Field Theory - Effective Field Theories (9 primary) -----
 
 
-- ID: 1765494
-  NUPA_Categories: Field Theory - Effective Field Theories
-  QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
-
 - ID: 1845763
   NUPA_Categories: Field Theory - Effective Field Theories
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
@@ -1626,8 +1612,17 @@
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-# ----- Field Theory - Scattering Amplitudes (15 primary) -----
+- ID: 2817787
+  NUPA_Categories: Field Theory - Effective Field Theories; Dark Matter - Axion-Photon Coupling; Dark Matter - Axion-Nucleon and EDM Coupling
+  QIS_Categories: Quantum Sensors - Optical and Photonic Platforms
 
+# ----- Field Theory - Scattering Amplitudes (16 primary) -----
+
+
+- ID: 2744332
+  NUPA_Categories: Field Theory - Scattering Amplitudes
+  QIS_Categories: Quantum Search, Optimization and Estimation - Numerical Integration and Statistical Inference
+  QIS_Methods: Variational Quantum Algorithms (VQA); Amplitude Estimation
 
 - ID: 744118
   NUPA_Categories: Field Theory - Scattering Amplitudes
@@ -1639,7 +1634,7 @@
 
 - ID: 1474160
   NUPA_Categories: Field Theory - Scattering Amplitudes
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 1707607
   NUPA_Categories: Field Theory - Scattering Amplitudes
@@ -1655,7 +1650,7 @@
 
 - ID: 1982842
   NUPA_Categories: Field Theory - Scattering Amplitudes
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2147114
   NUPA_Categories: Field Theory - Scattering Amplitudes
@@ -1683,14 +1678,18 @@
 
 - ID: 2897094
   NUPA_Categories: Field Theory - Scattering Amplitudes
-  QIS_Categories: Quantum Information - State Tomography and Characterization; Quantum Information - Magic and Nonstabilizerness
+  QIS_Categories: Quantum Information - Magic and Nonstabilizerness
 
 - ID: 2944584
   NUPA_Categories: Field Theory - Scattering Amplitudes
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
-# ----- Gravitation - Gravitational Wave Detection (40 primary) -----
+# ----- Gravitation - Gravitational Wave Detection (41 primary) -----
 
+
+- ID: 2918582
+  NUPA_Categories: Gravitation - Gravitational Wave Detection; Dark Matter - Axion-Photon Coupling
+  QIS_Categories: Quantum Sensors - Resonant Cavities and Circuits
 
 - ID: 636214
   NUPA_Categories: Gravitation - Gravitational Wave Detection
@@ -1852,7 +1851,7 @@
   NUPA_Categories: Gravitation - Gravitational Wave Detection
   QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms; Quantum Metrology - Entanglement-Enhanced Sensing
 
-# ----- Lattice Field Theories - Gauge Theories (106 primary) -----
+# ----- Lattice Field Theories - Gauge Theories (100 primary) -----
 
 
 - ID: 927312
@@ -1874,10 +1873,6 @@
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Simulator and System Design
   QIS_Methods: Analog Quantum Simulation
-
-- ID: 1459064
-  NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 1722024
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -1915,10 +1910,6 @@
 - ID: 2155128
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
-
-- ID: 2161656
-  NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 2670443
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2014,16 +2005,6 @@
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
   QIS_Methods: Tensor Networks
 
-- ID: 1258607
-  NUPA_Categories: Lattice Field Theories - Gauge Theories; Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Tensor Networks
-
-- ID: 1325807
-  NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Tensor Networks
-
 - ID: 1351227
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Simulator and System Design
@@ -2093,12 +2074,6 @@
 - ID: 2900982
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
-
-- ID: 2957684
-  Paper_Type: Review
-  NUPA_Categories: Lattice Field Theories - Gauge Theories
-  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-  QIS_Methods: Tensor Networks
 
 - ID: 1988127
   NUPA_Categories: Lattice Field Theories - Gauge Theories
@@ -2303,10 +2278,6 @@
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
 
-- ID: 1948906
-  NUPA_Categories: Lattice Field Theories - Gauge Theories; Lattice Field Theories - Scalar and Fermion Theories
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
-
 - ID: 1847158
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
@@ -2339,8 +2310,12 @@
   NUPA_Categories: Lattice Field Theories - Gauge Theories
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
-# ----- Lattice Field Theories - Scalar and Fermion Theories (25 primary) -----
+# ----- Lattice Field Theories - Scalar and Fermion Theories (28 primary) -----
 
+
+- ID: 1948906
+  NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 1810879
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
@@ -2454,8 +2429,40 @@
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
   QIS_Methods: Tensor Networks
 
-# ----- Lattice Field Theories - Schwinger Model (44 primary) -----
+- ID: 2659656
+  NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
+  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Simulation of Quantum Systems - Real-Time Dynamics
 
+- ID: 2962438
+  NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories; Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra; Simulation of Quantum Systems - Matrix Elements and Correlation Functions
+
+# ----- Lattice Field Theories - Schwinger Model (49 primary) -----
+
+
+- ID: 1459064
+  NUPA_Categories: Lattice Field Theories - Schwinger Model
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Entanglement and Bell Nonlocality
+
+- ID: 2161656
+  NUPA_Categories: Lattice Field Theories - Schwinger Model
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Simulation of Quantum Systems - Matrix Elements and Correlation Functions; Quantum Information - Entanglement and Bell Nonlocality
+
+- ID: 1258607
+  NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Scalar and Fermion Theories
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Tensor Networks
+
+- ID: 1325807
+  NUPA_Categories: Lattice Field Theories - Schwinger Model
+  QIS_Categories: Quantum Computing Methods - Representations and Encodings; Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Tensor Networks
+
+- ID: 2957684
+  Paper_Type: Review
+  NUPA_Categories: Lattice Field Theories - Schwinger Model
+  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Tensor Networks
 
 - ID: 1237921
   NUPA_Categories: Lattice Field Theories - Schwinger Model; Lattice Field Theories - Gauge Theories
@@ -2733,7 +2740,7 @@
 
 - ID: 616685
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 1737596
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2771,7 +2778,7 @@
 
 - ID: 1748657
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 1847760
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2783,15 +2790,15 @@
 
 - ID: 1924702
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2047171
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2182461
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2620111
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
@@ -2841,7 +2848,7 @@
   NUPA_Categories: Neutrino Physics - Collective Flavor Dynamics
   QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
-# ----- Neutrino Physics - Mass and Double Beta Decay (7 primary) -----
+# ----- Neutrino Physics - Mass and Double Beta Decay (8 primary) -----
 
 
 - ID: 2931439
@@ -2873,7 +2880,11 @@
   NUPA_Categories: Neutrino Physics - Mass and Double Beta Decay; Experimental Techniques - Detector Technologies
   QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
-# ----- Neutrino Physics - Oscillations and Propagation (86 primary) -----
+- ID: 2111184
+  NUPA_Categories: Neutrino Physics - Mass and Double Beta Decay
+  QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms
+
+# ----- Neutrino Physics - Oscillations and Propagation (84 primary) -----
 
 
 - ID: 3003976
@@ -2916,11 +2927,11 @@
 
 - ID: 855323
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence; Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 916551
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence; Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 1245893
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
@@ -2972,7 +2983,7 @@
 
 - ID: 1695664
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence; Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 1703807
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
@@ -3210,19 +3221,11 @@
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
   QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence
 
-- ID: 2816334
-  NUPA_Categories: Neutrino Physics - Oscillations and Propagation; Dark Matter - Axion-Electron Coupling; Dark Matter - Axion-Nucleon and EDM Coupling
-  QIS_Categories: Quantum Sensors - Optical and Photonic Platforms; Quantum Sensors - Atomic, Molecular, and Nuclear Platforms
-
 - ID: 2072873
   NUPA_Categories: Neutrino Physics - Oscillations and Propagation
   QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms
 
-- ID: 2111184
-  NUPA_Categories: Neutrino Physics - Oscillations and Propagation
-  QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms
-
-# ----- New Forces and Precision Tests - Exotic Spin-Dependent Interactions (14 primary) -----
+# ----- New Forces and Precision Tests - Exotic Spin-Dependent Interactions (13 primary) -----
 
 
 - ID: 1757421
@@ -3254,17 +3257,13 @@
   NUPA_Categories: New Forces and Precision Tests - Exotic Spin-Dependent Interactions; Dark Matter - Scalar Dark Matter; Dark Matter - Axion-Nucleon and EDM Coupling
   QIS_Categories: Quantum Sensors - Atomic, Molecular, and Nuclear Platforms; Quantum Sensors - Superconducting and Solid-State Platforms
 
-- ID: 2817787
-  NUPA_Categories: New Forces and Precision Tests - Exotic Spin-Dependent Interactions; Dark Matter - Axion-Photon Coupling; Dark Matter - Axion-Nucleon and EDM Coupling
-  QIS_Categories: Quantum Sensors - Optical and Photonic Platforms
-
 - ID: 1767666
   NUPA_Categories: New Forces and Precision Tests - Exotic Spin-Dependent Interactions; Dark Matter - Axion-Electron Coupling
   QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms; Quantum Sensors - Superconducting and Solid-State Platforms
 
 - ID: 1998855
   NUPA_Categories: New Forces and Precision Tests - Exotic Spin-Dependent Interactions
-  QIS_Categories: Quantum Sensors - Optomechanical and Levitated Platforms
+  QIS_Categories: Quantum Sensors - Superconducting and Solid-State Platforms
 
 - ID: 1604342
   NUPA_Categories: New Forces and Precision Tests - Exotic Spin-Dependent Interactions
@@ -3325,8 +3324,13 @@
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Clocks and Isomers
   QIS_Categories: Quantum Sensors - Atomic, Molecular, and Nuclear Platforms
 
-# ----- Nuclear Many-Body Physics - Nuclear Reactions and Response (15 primary) -----
+# ----- Nuclear Many-Body Physics - Nuclear Reactions and Response (16 primary) -----
 
+
+- ID: 1765494
+  NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
+  QIS_Categories: Quantum Computing Methods - Benchmarking and Resource Estimation; Simulation of Quantum Systems - Equilibrium Properties and Spectra
+  QIS_Methods: Variational Quantum Algorithms (VQA); Noise Mitigation
 
 - ID: 1665838
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
@@ -3353,10 +3357,6 @@
 - ID: 2175444
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
-
-- ID: 2659656
-  NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
-  QIS_Categories: Quantum Computing Methods - State Preparation Protocols; Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2750978
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response
@@ -3392,7 +3392,11 @@
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
   QIS_Methods: Variational Quantum Algorithms (VQA)
 
-# ----- Nuclear Many-Body Physics - Nuclear Structure (42 primary) -----
+- ID: 3072426
+  NUPA_Categories: Nuclear Many-Body Physics - Nuclear Reactions and Response; Nuclear Many-Body Physics - Nuclear Structure
+  QIS_Categories: Quantum Information - Magic and Nonstabilizerness
+
+# ----- Nuclear Many-Body Physics - Nuclear Structure (41 primary) -----
 
 
 - ID: 3068434
@@ -3477,10 +3481,6 @@
 - ID: 2668892
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
   QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra
-
-- ID: 3072426
-  NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
-  QIS_Categories: Quantum Information - Magic and Nonstabilizerness
 
 - ID: 1828963
   NUPA_Categories: Nuclear Many-Body Physics - Nuclear Structure
@@ -3612,7 +3612,7 @@
   NUPA_Categories: Particle Scattering and Decays - Charged Leptons
   QIS_Categories: Quantum Information - State Tomography and Characterization
 
-# ----- Particle Scattering and Decays - General Methods (20 primary) -----
+# ----- Particle Scattering and Decays - General Methods (19 primary) -----
 
 
 - ID: 3179359
@@ -3621,7 +3621,7 @@
 
 - ID: 729754
   NUPA_Categories: Particle Scattering and Decays - General Methods
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Open Quantum Systems and Decoherence
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence
 
 - ID: 1516805
   NUPA_Categories: Particle Scattering and Decays - General Methods; Particle Scattering and Decays - Charged Leptons; Particle Scattering and Decays - Photons; Particle Scattering and Decays - W, Z and Higgs Bosons
@@ -3679,7 +3679,7 @@
 
 - ID: 3071252
   NUPA_Categories: Particle Scattering and Decays - General Methods; Particle Scattering and Decays - Top Quarks; Particle Scattering and Decays - W, Z and Higgs Bosons
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Magic and Nonstabilizerness; Quantum Information - State Tomography and Characterization
+  QIS_Categories: Quantum Information - State Tomography and Characterization; Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Magic and Nonstabilizerness
 
 - ID: 3212551
   NUPA_Categories: Particle Scattering and Decays - General Methods; Particle Scattering and Decays - W, Z and Higgs Bosons; Field Theory - Effective Field Theories
@@ -3691,10 +3691,6 @@
 
 - ID: 1759762
   NUPA_Categories: Particle Scattering and Decays - General Methods; Particle Scattering and Decays - W, Z and Higgs Bosons
-  QIS_Categories: Quantum Information - State Tomography and Characterization; Quantum Information - Entanglement and Bell Nonlocality
-
-- ID: 3089176
-  NUPA_Categories: Particle Scattering and Decays - General Methods; Particle Scattering and Decays - Photons
   QIS_Categories: Quantum Information - State Tomography and Characterization; Quantum Information - Entanglement and Bell Nonlocality
 
 # ----- Particle Scattering and Decays - Hadrons (32 primary) -----
@@ -3722,7 +3718,7 @@
 
 - ID: 495690
   NUPA_Categories: Particle Scattering and Decays - Hadrons
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Open Quantum Systems and Decoherence
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence
 
 - ID: 501705
   NUPA_Categories: Particle Scattering and Decays - Hadrons
@@ -3746,7 +3742,7 @@
 
 - ID: 713115
   NUPA_Categories: Particle Scattering and Decays - Hadrons
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Open Quantum Systems and Decoherence
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 745605
   NUPA_Categories: Particle Scattering and Decays - Hadrons
@@ -3830,8 +3826,12 @@
   NUPA_Categories: Particle Scattering and Decays - Hadrons
   QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - State Tomography and Characterization
 
-# ----- Particle Scattering and Decays - Photons (10 primary) -----
+# ----- Particle Scattering and Decays - Photons (11 primary) -----
 
+
+- ID: 3089176
+  NUPA_Categories: Particle Scattering and Decays - Photons
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - State Tomography and Characterization
 
 - ID: 2660572
   NUPA_Categories: Particle Scattering and Decays - Photons; Particle Scattering and Decays - Charged Leptons
@@ -4062,7 +4062,7 @@
 
 - ID: 3085487
   NUPA_Categories: Particle Scattering and Decays - W, Z and Higgs Bosons
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 3091771
   NUPA_Categories: Particle Scattering and Decays - W, Z and Higgs Bosons
@@ -4118,10 +4118,6 @@
 - ID: 2182416
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
   QIS_Categories: Simulation of Quantum Systems - Matrix Elements and Correlation Functions
-
-- ID: 2962438
-  NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Simulation of Quantum Systems - Equilibrium Properties and Spectra; Simulation of Quantum Systems - Matrix Elements and Correlation Functions
 
 - ID: 3075216
   Paper_Type: Review
@@ -4219,7 +4215,7 @@
 
 - ID: 3080447
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity; Quantum Information - Entanglement and Bell Nonlocality
+  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 3154192
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
@@ -4260,9 +4256,13 @@
 - ID: 3150112
   Paper_Type: Review
   NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering; Nuclear Many-Body Physics - Nuclear Structure; Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Information - Magic and Nonstabilizerness; Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity; Quantum Information - Magic and Nonstabilizerness; Quantum Information - Entanglement and Bell Nonlocality
 
-# ----- Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma (25 primary) -----
+- ID: 3183612
+  NUPA_Categories: Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
+
+# ----- Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma (24 primary) -----
 
 
 - ID: 1821937
@@ -4293,11 +4293,7 @@
 
 - ID: 3174441
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality
-
-- ID: 3183612
-  NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma; Quantum Chromodynamics - Hadron Structure and Deep Inelastic Scattering
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Open Quantum Systems and Decoherence; Quantum Information - Entanglement and Bell Nonlocality
 
 - ID: 841925
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
@@ -4368,8 +4364,12 @@
   NUPA_Categories: Quantum Chromodynamics - Heavy-Ion Collisions and Quark-Gluon Plasma
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Information - Open Quantum Systems and Decoherence
 
-# ----- Quantum Chromodynamics - Jets and Hadronization (15 primary) -----
+# ----- Quantum Chromodynamics - Jets and Hadronization (16 primary) -----
 
+
+- ID: 2849124
+  NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
+  QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics
 
 - ID: 2136025
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
@@ -4417,7 +4417,7 @@
 
 - ID: 2843450
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
-  QIS_Categories: Quantum Information - Entanglement and Bell Nonlocality; Quantum Information - Entanglement Entropy and Complexity
+  QIS_Categories: Quantum Information - Entanglement Entropy and Complexity
 
 - ID: 2931450
   NUPA_Categories: Quantum Chromodynamics - Jets and Hadronization
