@@ -2445,9 +2445,9 @@
   QIS_Categories: Quantum Computing Methods - Representations and Encodings
 
 - ID: 2918564
-  NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories
+  NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories; Lattice Field Theories - Schwinger Model
   QIS_Categories: Simulation of Quantum Systems - Real-Time Dynamics; Quantum Computing Methods - State Preparation Protocols
-  QIS_Methods: Noise Mitigation; Variational Quantum Algorithms (VQA)
+  QIS_Methods: Noise Mitigation; Tensor Networks; Variational Quantum Algorithms (VQA)
 
 - ID: 3129469
   NUPA_Categories: Lattice Field Theories - Scalar and Fermion Theories

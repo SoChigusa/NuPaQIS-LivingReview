@@ -565,7 +565,7 @@ For quantum computing papers, start with the goal of the calculation. Simulation
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://doi.org/10.1103/tlnp-42yg">DOI</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code> </summary>
@@ -2800,7 +2800,7 @@ For quantum computing papers, start with the goal of the calculation. Simulation
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 

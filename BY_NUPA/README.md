@@ -4233,7 +4233,7 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
 + <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026
-+ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 <details>
 <summary> (2026) <b>Exclusive Scattering Channels from Entanglement Structure in Real-Time Simulations</b> [<a href="https://arxiv.org/abs/2603.15621">arXiv</a>] [<a href="https://doi.org/10.1103/tlnp-42yg">DOI</a>] [<a href="https://inspirehep.net/literature/3129469">INSPIRE</a>] <code>Expand</code> </summary>
@@ -5715,6 +5715,16 @@
 + <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1599325"> Jack Y. Araz</a>, <a href="https://inspirehep.net/authors/2814346"> Siddhanth Bhowmick</a>, <a href="https://inspirehep.net/authors/1904640"> Matt Grau</a>, <a href="https://inspirehep.net/authors/2811002"> Thomas J. McEntire</a>, <a href="https://inspirehep.net/authors/1077892"> Felix Ringer</a>
 + <strong>Posted on <a href="https://arxiv.org/abs/2407.17556">arXiv:2407.17556</a>:</strong> 24 July 2024
 + <strong>Published in <a href="https://doi.org/10.1103/PhysRevD.111.034506">Phys.Rev.D 111 (2025) 3, 034506</a>:</strong> 01 February 2025</details>
+
+
+
+<details>
+<summary> (2025) <b>Digital quantum simulations of scattering in quantum field theories using W states</b> [<a href="https://arxiv.org/abs/2505.03111">arXiv</a>] [<a href="https://doi.org/10.1038/s41567-026-03436-8">DOI</a>] [<a href="https://inspirehep.net/literature/2918564">INSPIRE</a>] <code>Expand</code> </summary>
+
++ <strong>Authors:</strong> <a href="https://inspirehep.net/authors/1897377"> Roland C. Farrell</a>, <a href="https://inspirehep.net/authors/2106014"> Nikita A. Zemlevskiy</a>, <a href="https://inspirehep.net/authors/1789348"> Marc Illa</a>, <a href="https://inspirehep.net/authors/992791"> John Preskill</a>
++ <strong>Posted on <a href="https://arxiv.org/abs/2505.03111">arXiv:2505.03111</a>:</strong> 05 May 2025
++ <strong>Published in <a href="https://doi.org/10.1038/s41567-026-03436-8">Nature Phys.</a>:</strong> 11 September 2026
++ <strong>Methods:</strong> <a href="../README.md#qis-method-noise-mitigation">Noise Mitigation</a>; <a href="../README.md#qis-method-tensor-networks">Tensor Networks</a>; <a href="../README.md#qis-method-variational-quantum-algorithms-vqa">Variational Quantum Algorithms (VQA)</a></details>
 
 
 
